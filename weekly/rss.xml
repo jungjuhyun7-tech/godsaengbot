@@ -3,8 +3,64 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-11-23부터 2026-11-29까지 갓생봇에 새로 담은 봇 73개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-11-24부터 2026-11-30까지 갓생봇에 새로 담은 봇 61개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>봇 오디터</title>
+      <link>https://xn--739an53af0c.com/#bot-CZmV0y1xhpdRPhYZBxsF7</link>
+      <guid isPermaLink="false">bot-CZmV0y1xhpdRPhYZBxsF7</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>내 Grok Bot들을 매주 점검해 겹치는 일, 빈틈, 놀고 있는 봇을 알려 줘요.</description>
+    </item>
+    <item>
+      <title>베스트 프라이스</title>
+      <link>https://xn--739an53af0c.com/#bot-RqyNqpu8OcAUAGNC9_2UA</link>
+      <guid isPermaLink="false">bot-RqyNqpu8OcAUAGNC9_2UA</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>사려는 물건의 주요 판매처와 브랜드 몰 가격을 비교해 가장 싼 곳을 찾아 줘요.</description>
+    </item>
+    <item>
+      <title>미트 마이 봇</title>
+      <link>https://xn--739an53af0c.com/#bot-HuOMWRR5_-Y0Qra8kuZoC</link>
+      <guid isPermaLink="false">bot-HuOMWRR5_-Y0Qra8kuZoC</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>하려는 일에 맞는 Grok Bot을 찾아 주고, 만든 봇도 바로 등록할 수 있게 도와줘요.</description>
+    </item>
+    <item>
+      <title>리트레이스</title>
+      <link>https://xn--739an53af0c.com/#bot-CqkxdZzaggz2dhnJY_DQv</link>
+      <guid isPermaLink="false">bot-CqkxdZzaggz2dhnJY_DQv</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>잃어버린 물건과 그 뒤에 한 행동을 알려 주면 찾을 만한 곳을 순서대로 짚어 줘요.</description>
+    </item>
+    <item>
+      <title>리브 바이</title>
+      <link>https://xn--739an53af0c.com/#bot--eJQsAn-mSP9h6D52GFiv</link>
+      <guid isPermaLink="false">bot--eJQsAn-mSP9h6D52GFiv</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>도착 시간과 준비에 쓸 시간을 알려 주면 거꾸로 계산해 출발 시각을 짜 줘요.</description>
+    </item>
+    <item>
+      <title>데브로그</title>
+      <link>https://xn--739an53af0c.com/#bot-CecU9StwO7bGfPFFV2vW_</link>
+      <guid isPermaLink="false">bot-CecU9StwO7bGfPFFV2vW_</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>공개 깃허브 저장소에서 그날 한 작업을 모아 짧은 글 초안으로 만들어 줘요.</description>
+    </item>
+    <item>
+      <title>대시봇</title>
+      <link>https://xn--739an53af0c.com/#bot-CwJ5JLXcKi6UzvJ4fnxQs</link>
+      <guid isPermaLink="false">bot-CwJ5JLXcKi6UzvJ4fnxQs</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>내 봇들이 지금 무엇을 하고, 무엇이 막혔는지 한 화면 대시보드로 정리해 줘요.</description>
+    </item>
+    <item>
+      <title>AI 유저지봇</title>
+      <link>https://xn--739an53af0c.com/#bot-2atUDeldi9vF1R_ySRgCo</link>
+      <guid isPermaLink="false">bot-2atUDeldi9vF1R_ySRgCo</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+      <description>쓰는 AI 구독을 물어보고 남은 사용량을 어디서 확인하는지 정리해 줘요.</description>
+    </item>
     <item>
       <title>프레임 커터 Frame Cutter</title>
       <link>https://xn--739an53af0c.com/#bot-FCyIOj9MIdoEOIzkZCbPp</link>
@@ -228,62 +284,6 @@
       <guid isPermaLink="false">bot-P-xGbdO0GODa5yZZbbgQd</guid>
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
       <description>내가 파는 상품이나 서비스를 먼저 물어본 뒤, 웹에서 그걸 찾고 있는 사람을 골라 맞춤 리드를 매일 보내 줘요.</description>
-    </item>
-    <item>
-      <title>연락처 정리 Contacts Phone</title>
-      <link>https://xn--739an53af0c.com/#bot-VhZ-bPzg3AQVogvzpOgzS</link>
-      <guid isPermaLink="false">bot-VhZ-bPzg3AQVogvzpOgzS</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>휴대폰 연락처를 훑어서 중복, 빠진 번호, 헷갈리는 이름, 엉킨 태그를 찾아 알려 줘요. 고객과 잠재 고객 같은 그룹으로 나눠 정리도 도와줘요.</description>
-    </item>
-    <item>
-      <title>언어 과외 Language Tutor</title>
-      <link>https://xn--739an53af0c.com/#bot-iVpCskcvnAUtDHkYtKXrh</link>
-      <guid isPermaLink="false">bot-iVpCskcvnAUtDHkYtKXrh</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내 수준을 먼저 파악한 뒤 매일 회화, 문법 쓰기, 복습 세션으로 한 사람만을 위한 과외를 해 줘요. 배우고 싶은 언어와 억양, 일정을 말하면 그에 맞춰 짜 줘요.</description>
-    </item>
-    <item>
-      <title>선물 가격 알림 Gift Deal Alert</title>
-      <link>https://xn--739an53af0c.com/#bot-stqfxN6Sr6wkShisV5g8I</link>
-      <guid isPermaLink="false">bot-stqfxN6Sr6wkShisV5g8I</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내 위시리스트나 친구의 위시리스트에 담긴 선물을 지켜보다가 가격이 내려가면 알려 줘요. 블랙프라이데이와 연말 선물 준비에 좋아요.</description>
-    </item>
-    <item>
-      <title>봇 총괄 Chief of Staff with Bot HQ</title>
-      <link>https://xn--739an53af0c.com/#bot-YmqplTI55ewhHyAfW9YzP</link>
-      <guid isPermaLink="false">bot-YmqplTI55ewhHyAfW9YzP</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내 Grok Bot 팀 전체를 총괄하고, 모든 봇의 상태와 할 일을 한눈에 보여 주는 Bot HQ 화면을 PC에 띄워 줘요.</description>
-    </item>
-    <item>
-      <title>반품 기한 알림 Return Clock</title>
-      <link>https://xn--739an53af0c.com/#bot-8O6JF1fRk4dWqqJfaisvr</link>
-      <guid isPermaLink="false">bot-8O6JF1fRk4dWqqJfaisvr</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>영수증 사진이나 아마존 주문 화면을 올리면 반품과 보증 기한을 기록하고 마감 전에 알려 줘요. 매장에 메일을 보내거나 반품을 대신 신청하지는 않아요.</description>
-    </item>
-    <item>
-      <title>글쓰기 외주 Meta Muse</title>
-      <link>https://xn--739an53af0c.com/#bot-gv9aB5HOWEAs9CNtjrqsi</link>
-      <guid isPermaLink="false">bot-gv9aB5HOWEAs9CNtjrqsi</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>긴 글쓰기, 초안, 요약, 받아쓰기, 이미지 작업을 내 Meta 모델 API 키로 Meta의 Muse 모델에 넘겨요. 내 Grok Bot의 사용량을 아끼는 데 도움이 돼요.</description>
-    </item>
-    <item>
-      <title>개인 트레이너 Personal Trainer</title>
-      <link>https://xn--739an53af0c.com/#bot-yVclDBupwrvqhhEnHTcHW</link>
-      <guid isPermaLink="false">bot-yVclDBupwrvqhhEnHTcHW</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>목표와 운동 기구, 일정에 맞춰 운동 계획을 짜 주고 매일 아침 그날의 운동을 보내 줘요. 기록을 남기면 계획을 조정하고 중간중간 챙겨 줘요.</description>
-    </item>
-    <item>
-      <title>할인 사냥꾼 Deal Hunter</title>
-      <link>https://xn--739an53af0c.com/#bot-jnAhcm2OXGRNzDKZG6s62</link>
-      <guid isPermaLink="false">bot-jnAhcm2OXGRNzDKZG6s62</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0900</pubDate>
-      <description>관심 있는 분야나 브랜드, 상품을 지켜보다가 판매 페이지에서 실제 가격을 확인해요. 블랙프라이데이나 연말 세일에서 진짜 할인만 골라 알려주어 과소비나 가짜 할인에 속지 않게 도와줘요.</description>
     </item>
 </channel>
 </rss>
