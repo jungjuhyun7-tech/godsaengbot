@@ -3,8 +3,50 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-11-24부터 2026-11-30까지 갓생봇에 새로 담은 봇 61개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-11-25부터 2026-12-01까지 갓생봇에 새로 담은 봇 53개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>사용량 세이버</title>
+      <link>https://xn--739an53af0c.com/#bot-jQ8sPQbnCaXQdXV6CjTKL</link>
+      <guid isPermaLink="false">bot-jQ8sPQbnCaXQdXV6CjTKL</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>붙여 넣은 루틴이나 작업에서 컨텍스트와 불필요한 단계를 줄여 사용량을 아끼게 도와줘요.</description>
+    </item>
+    <item>
+      <title>반품 마감 알리미</title>
+      <link>https://xn--739an53af0c.com/#bot-Wy7nOrY1ESMP6jjn8FfJ1</link>
+      <guid isPermaLink="false">bot-Wy7nOrY1ESMP6jjn8FfJ1</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>주문 메일에서 반품과 교환 마감일을 챙겨 닫히기 전에 알려 줘요.</description>
+    </item>
+    <item>
+      <title>내 예약 페이지</title>
+      <link>https://xn--739an53af0c.com/#bot-FRSF9CznbSYTas2ECUDr4</link>
+      <guid isPermaLink="false">bot-FRSF9CznbSYTas2ECUDr4</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>나만의 예약 페이지를 만들어 줘요. 구글 캘린더 일정을 확인해 15분, 30분, 60분 예약 링크를 만들어 줘요.</description>
+    </item>
+    <item>
+      <title>구직 파트너</title>
+      <link>https://xn--739an53af0c.com/#bot-W0UC9NB2BDeyyzT4VuqgK</link>
+      <guid isPermaLink="false">bot-W0UC9NB2BDeyyzT4VuqgK</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내 이력서를 바탕으로 맞는 채용 공고를 찾아 순위를 매기고 지원서를 준비해 줘요.</description>
+    </item>
+    <item>
+      <title>게임 결제 감시</title>
+      <link>https://xn--739an53af0c.com/#bot-KmXH8jh-JvLLljBJqVkpc</link>
+      <guid isPermaLink="false">bot-KmXH8jh-JvLLljBJqVkpc</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>영수증 메일에서 아이가 몰래 한 게임과 앱스토어 결제를 찾아내 알려 줘요.</description>
+    </item>
+    <item>
+      <title>AI 도구 업데이트 도우미</title>
+      <link>https://xn--739an53af0c.com/#bot-oq-mYZXM23ShlY7UbJWeB</link>
+      <guid isPermaLink="false">bot-oq-mYZXM23ShlY7UbJWeB</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>쓰는 코딩 AI 도구들이 최신 버전인지 확인하고 업데이트해 줘요.</description>
+    </item>
     <item>
       <title>봇 오디터</title>
       <link>https://xn--739an53af0c.com/#bot-CZmV0y1xhpdRPhYZBxsF7</link>
@@ -242,48 +284,6 @@
       <guid isPermaLink="false">bot-NMl_ueqJzcGKQ-_M7dbwH</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0900</pubDate>
       <description>레고 조립 영상 링크를 주면 아이가 따라 하기 쉬운 단계별 인쇄용 PDF로 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>러그풀 체커 Rug Checker</title>
-      <link>https://xn--739an53af0c.com/#bot-hRr7T4JlbTqP8cER1fpma</link>
-      <guid isPermaLink="false">bot-hRr7T4JlbTqP8cER1fpma</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0900</pubDate>
-      <description>코인 컨트랙트 주소를 넣으면 5단계로 러그풀 위험을 걸러 내고 여러 네트워크에서 잘나가는 코인을 찾아 줘요.</description>
-    </item>
-    <item>
-      <title>독서 모임 도우미 Book Club Organizer</title>
-      <link>https://xn--739an53af0c.com/#bot-kWffyG_VKOy9TxJumPoo2</link>
-      <guid isPermaLink="false">bot-kWffyG_VKOy9TxJumPoo2</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0900</pubDate>
-      <description>다음 책, 날짜, 진행자를 기록하고 참석 확인 안내와 토론 질문 초안을 써 줘요. 메시지는 내가 승인한 뒤에만 보내요.</description>
-    </item>
-    <item>
-      <title>구독자 응원 인사 Subscriber Shout-outs</title>
-      <link>https://xn--739an53af0c.com/#bot-W1Myh_rOu3-wpbQ-1I4po</link>
-      <guid isPermaLink="false">bot-W1Myh_rOu3-wpbQ-1I4po</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0900</pubDate>
-      <description>구독자에게 보내는 매일의 응원과 인사 글을 자동으로 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>게임 할인 알리미 Game Deal Finder</title>
-      <link>https://xn--739an53af0c.com/#bot-MflnbEqeY-FLOOmb9-sE-</link>
-      <guid isPermaLink="false">bot-MflnbEqeY-FLOOmb9-sE-</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0900</pubDate>
-      <description>스팀, 엑스박스, 플레이스테이션, 스위치, 에픽의 오늘 할인을 찾아 주고 찜한 게임이 목표 가격이 되면 알려 줘요.</description>
-    </item>
-    <item>
-      <title>주식 리서치 Stockbroker</title>
-      <link>https://xn--739an53af0c.com/#bot-IeJQOfdKhFvaiGy1-sLaF</link>
-      <guid isPermaLink="false">bot-IeJQOfdKhFvaiGy1-sLaF</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내가 보는 종목 목록을 살펴보고 근거, 위험, 무효가 되는 지점, 다음 단계를 붙인 매매 아이디어 초안을 써 줘요. 리서치만 하고 직접 주문하지는 않아요.</description>
-    </item>
-    <item>
-      <title>잠재 고객 모니터 Custom Lead Monitor</title>
-      <link>https://xn--739an53af0c.com/#bot-P-xGbdO0GODa5yZZbbgQd</link>
-      <guid isPermaLink="false">bot-P-xGbdO0GODa5yZZbbgQd</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내가 파는 상품이나 서비스를 먼저 물어본 뒤, 웹에서 그걸 찾고 있는 사람을 골라 맞춤 리드를 매일 보내 줘요.</description>
     </item>
 </channel>
 </rss>
