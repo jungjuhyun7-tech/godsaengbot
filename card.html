@@ -544,8 +544,8 @@ html.gs-hu .fph p{color:#526176}
 <p class="eff">테스트에서 고른 봇 세 명을 한 장 명함으로 그려요. 입력한 이름과 그림은 이 기기 안에서만 다루고, 서버로 보내지 않아요.</p>
 <p>쓰는 방법 세 가지예요. 갓생 MBTI나 질문 테스트 결과에서 버튼을 누르면 고른 봇이 자동으로 채워져요. 이름을 적고 미리보기를 확인한 뒤, 이미지로 저장하면 끝이에요. 직접 이 페이지로 오셔도 봇 이름을 손으로 적을 수 있어요.</p>
 <form class="card-form" id="card-form" autocomplete="on">
-<label>이름 <input id="card-name" maxlength="24" placeholder="예: 정주현"></label>
-<label>한 줄 소개 <input id="card-role" maxlength="40" placeholder="예: 메일 정리와 일정 조율"></label>
+<label>이름 <input id="card-name" maxlength="48" placeholder="예: 정주현"></label>
+<label>한 줄 소개 <input id="card-role" maxlength="80" placeholder="예: 메일 정리와 일정 조율"></label>
 </form>
 <p class="card-note" id="card-src">봇은 아래에서 바꾸거나, 테스트 결과에서 가져와 쓸 수 있어요.</p>
 <form class="card-form" id="card-bots">
@@ -754,17 +754,42 @@ import '/vendor/lucian-icons/heart.js';
     window._gsCardMeta={type:d.type||'',nick:d.nick||''};
   }
   function wrap(ctx, text, x, y, maxW, lineH, maxLines){
+    /* gs-card-wrap */
     text=String(text||'');
-    var words=text.split(''), lines=[], cur='';
-    // character wrap for Korean
-    for(var i=0;i<words.length;i++){
-      var t=cur+words[i];
-      if(ctx.measureText(t).width>maxW && cur){
-        lines.push(cur); cur=words[i];
-        if(lines.length===maxLines) break;
-      } else cur=t;
+    var lines=[], cur='';
+    function emit(s){
+      if(lines.length>=maxLines) return;
+      s=String(s||'').replace(/\s+$/,'');
+      if(s) lines.push(s);
     }
-    if(lines.length<maxLines && cur) lines.push(cur);
+    function appendChars(chunk){
+      for(var i=0;i<chunk.length;i++){
+        if(lines.length>=maxLines) return;
+        var t=cur+chunk[i];
+        if(ctx.measureText(t).width>maxW && cur){
+          emit(cur); cur=chunk[i];
+        } else cur=t;
+      }
+    }
+    function appendWord(word){
+      if(lines.length>=maxLines) return;
+      var t=cur?cur+' '+word:word;
+      if(ctx.measureText(t).width<=maxW){ cur=t; return; }
+      if(cur){ emit(cur); cur=''; }
+      if(lines.length>=maxLines) return;
+      if(ctx.measureText(word).width<=maxW){ cur=word; return; }
+      appendChars(word);
+    }
+    if(/\s/.test(text)){
+      var parts=text.split(/\s+/);
+      for(var i=0;i<parts.length;i++){
+        if(lines.length>=maxLines) break;
+        if(parts[i]) appendWord(parts[i]);
+      }
+    } else {
+      appendChars(text);
+    }
+    if(lines.length<maxLines && cur) emit(cur);
     for(var j=0;j<lines.length;j++) ctx.fillText(lines[j], x, y+j*lineH);
     return lines.length;
   }
@@ -849,6 +874,26 @@ import '/vendor/lucian-icons/heart.js';
       setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
     }, 'image/png');
   }
+
+  window.gsCardRedraw=function(){ draw(); };
+  if(!window.__gsCardLangObs){
+    window.__gsCardLangObs=new MutationObserver(function(){ draw(); });
+    window.__gsCardLangObs.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    window.addEventListener('storage',function(e){ if(e.key==='gsb-lang') draw(); });
+  }
+  window.setL=function(l){
+    if(l!=='en'&&l!=='ko') return;
+    try{localStorage.setItem('gsb-lang',l)}catch(e){}
+    document.documentElement.lang=l;
+    var lb=document.getElementById('lb');
+    if(lb) lb.textContent=l==='en'?'KO':'EN';
+    try{
+      var u=new URL(location.href);
+      u.searchParams.set('lang',l);
+      history.replaceState(null,'',u);
+    }catch(e){}
+    draw();
+  };
   loadSaved();
   draw();
   $('card-draw').addEventListener('click', draw);
