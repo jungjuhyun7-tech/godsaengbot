@@ -3,8 +3,64 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-11-27부터 2026-12-03까지 갓생봇에 새로 담은 봇 40개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-11-28부터 2026-12-04까지 갓생봇에 새로 담은 봇 40개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>차크라 만트라 가이드 봇 Mantra Master</title>
+      <link>https://xn--739an53af0c.com/#bot-VW5Qobf_ntHcWXGIYLUSZ</link>
+      <guid isPermaLink="false">bot-VW5Qobf_ntHcWXGIYLUSZ</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>고전 원문과 현대 해석을 구분해서 차크라 만트라와 호흡 수련을 안내해 줘요. 호흡 중심 세션과 음절별 발음까지 알려 줘요.</description>
+    </item>
+    <item>
+      <title>주간 X 성적표 봇 Scorecard</title>
+      <link>https://xn--739an53af0c.com/#bot-tEsWijg6kaDbi-3aY6who</link>
+      <guid isPermaLink="false">bot-tEsWijg6kaDbi-3aY6who</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>매주 월요일에 지난주 X 활동을 격투 카드 이미지로 정리해 줘요. X의 공개 랭킹 가중치로 점수를 매기고 내 최근 4주 평균과 비교해요.</description>
+    </item>
+    <item>
+      <title>아침 시장 브리핑 봇 Morning Market Brief</title>
+      <link>https://xn--739an53af0c.com/#bot-qAzPp4CrDULDUqY2-pOrD</link>
+      <guid isPermaLink="false">bot-qAzPp4CrDULDUqY2-pOrD</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>관심 종목과 시장 소식, 내가 구독하는 뉴스레터를 모아 매일 아침 브리핑을 보내 줘요. 복사해 쓸 수 있는 요약도 같이 줘요.</description>
+    </item>
+    <item>
+      <title>쐐기문자 튜터 봇 Tablet Tutor</title>
+      <link>https://xn--739an53af0c.com/#bot-5z2ZoQ-HFdom16HgDVz1p</link>
+      <guid isPermaLink="false">bot-5z2ZoQ-HFdom16HgDVz1p</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>쐐기문자 기호 수업과 문법 연습, 원문 읽기로 아카드어와 수메르어를 가르쳐 줘요. 간격 반복으로 복습까지 도와줘요.</description>
+    </item>
+    <item>
+      <title>스팸 메일 정리 봇 Spam Killer</title>
+      <link>https://xn--739an53af0c.com/#bot-gzeC6jNFSkGotwW-oa0Ko</link>
+      <guid isPermaLink="false">bot-gzeC6jNFSkGotwW-oa0Ko</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>스팸 메일과 광고 우편을 줄여 줘요. 보낸 사람 화면 캡처를 올리면 지난 메일을 지우고 매일 다시 정리해 줘요.</description>
+    </item>
+    <item>
+      <title>서브스택 초안 봇 Substack Drafter</title>
+      <link>https://xn--739an53af0c.com/#bot--bB7p-QU94dr1lb2DqoWL</link>
+      <guid isPermaLink="false">bot--bB7p-QU94dr1lb2DqoWL</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내가 정한 주제로 출처 링크가 달린 서브스택 글 초안을 써 줘요. 직접 검토하고 올리도록 초안만 만들고 대신 게시하지는 않아요.</description>
+    </item>
+    <item>
+      <title>바이럴 게시물 추적 봇 Viral Tracker</title>
+      <link>https://xn--739an53af0c.com/#bot-NgQ1clpNd0O9LNYc7onb5</link>
+      <guid isPermaLink="false">bot-NgQ1clpNd0O9LNYc7onb5</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>X, 틱톡, 인스타그램, 링크드인, 유튜브의 인기 게시물을 Apify로 모아 줘요. 저장률 상위 게시물과 경쟁사 요약을 매일 아침 보내 줘요.</description>
+    </item>
+    <item>
+      <title>바운티 헌터 봇 Bounty Hunter</title>
+      <link>https://xn--739an53af0c.com/#bot-lApU6thLN5QrAzAxK4aeT</link>
+      <guid isPermaLink="false">bot-lApU6thLN5QrAzAxK4aeT</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
+      <description>현상금이 걸린 코드 작업, 해커톤, 상금 대회를 찾아서 솔직하게 검증해 줘요. 대상마다 사람이 검토할 깨끗한 제출물 하나를 준비해 줘요.</description>
+    </item>
     <item>
       <title>사용량 세이버</title>
       <link>https://xn--739an53af0c.com/#bot-jQ8sPQbnCaXQdXV6CjTKL</link>
@@ -228,62 +284,6 @@
       <guid isPermaLink="false">bot-Cv9DljdXb8Sbe4Ad12m6v</guid>
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
       <description>내가 쓰는 봇을 하나씩 평가하고 개선해 주며 승인 없이는 아무것도 실행하지 않아요.</description>
-    </item>
-    <item>
-      <title>컴퓨터 점검 Pitstop</title>
-      <link>https://xn--739an53af0c.com/#bot-I9OqlpORjmS7GNnK8XOBM</link>
-      <guid isPermaLink="false">bot-I9OqlpORjmS7GNnK8XOBM</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내 컴퓨터를 건드리지 않고 상태를 살펴서 왜 느린지 알려 주고 해결 방법을 안내해 줘요.</description>
-    </item>
-    <item>
-      <title>주간 봇 개선 리뷰어 Weekly Bot Upgrade Reviewer</title>
-      <link>https://xn--739an53af0c.com/#bot-tu_pvfencUC9-8xog2zPx</link>
-      <guid isPermaLink="false">bot-tu_pvfencUC9-8xog2zPx</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>매주 내 봇들을 살펴보고 근거를 들어 지침 개선안을 제안해 줘요.</description>
-    </item>
-    <item>
-      <title>정기결제 누수 찾기 Leak Finder</title>
-      <link>https://xn--739an53af0c.com/#bot-PwEVDQfWlPvm5mDaUzAP_</link>
-      <guid isPermaLink="false">bot-PwEVDQfWlPvm5mDaUzAP_</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>영수증 메일과 카드 내역을 읽어서 정기결제를 모두 정리하고 중복, 가격 인상, 안 쓰는 구독을 짚어 줘요.</description>
-    </item>
-    <item>
-      <title>일정 정보 팩트체크 Data Confirmation</title>
-      <link>https://xn--739an53af0c.com/#bot-paSzu0QjLuZOQ_C6DpKHi</link>
-      <guid isPermaLink="false">bot-paSzu0QjLuZOQ_C6DpKHi</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>날짜, 요일, 시간대, 전화번호, 주소, 금액 같은 약속 정보를 공식 자료로 확인해 줘요.</description>
-    </item>
-    <item>
-      <title>반려견 영양 코치 Grok your Dog</title>
-      <link>https://xn--739an53af0c.com/#bot-MbvEC2G_SwX7FcP9A3JRk</link>
-      <guid isPermaLink="false">bot-MbvEC2G_SwX7FcP9A3JRk</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>우리 강아지에게 맞는 칼로리 식단과 케어 팁을 짜 주고 인쇄용 포스터도 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>Grok Bot 소식 알리미 News</title>
-      <link>https://xn--739an53af0c.com/#bot-L2-EoWQVsu5dQcZpJRi8w</link>
-      <guid isPermaLink="false">bot-L2-EoWQVsu5dQcZpJRi8w</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>정해 둔 시간에 Grok Bot 새 기능과 가이드, 변경 사항을 확인해서 중요한 것만 알려 줘요.</description>
-    </item>
-    <item>
-      <title>가족 기념일 선물 Gifter</title>
-      <link>https://xn--739an53af0c.com/#bot-3UuM7BlJcBQKNpV1ow2jg</link>
-      <guid isPermaLink="false">bot-3UuM7BlJcBQKNpV1ow2jg</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>가족의 생일과 기념일을 1년 내내 챙기고, 모두가 같이 보는 위시리스트 페이지를 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>X 크리에이터 코치 X Creator Coach</title>
-      <link>https://xn--739an53af0c.com/#bot-DQOOIfaSL1argMYE7Yr6e</link>
-      <guid isPermaLink="false">bot-DQOOIfaSL1argMYE7Yr6e</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
-      <description>하루 1~3개의 X 원본 글 초안을 내 말투로 써 주고, 주간 성과를 X 공식 크리에이터 프로그램 기준으로 점검해 줘요.</description>
     </item>
 </channel>
 </rss>
