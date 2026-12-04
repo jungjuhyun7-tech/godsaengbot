@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-11-28부터 2026-12-04까지 갓생봇에 새로 담은 봇 40개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-11-29부터 2026-12-05까지 갓생봇에 새로 담은 봇 35개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>차크라 만트라 가이드 봇 Mantra Master</title>
@@ -249,41 +249,6 @@
       <guid isPermaLink="false">bot-UFZc7kTf9hDzVwEdbUwBz</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
       <description>집에 있는 보드게임 규칙을 2분 안에 가르쳐 주고 오늘 할 게임을 골라 주며 승자 기록도 남겨 줘요.</description>
-    </item>
-    <item>
-      <title>시니어 채용공고 다듬기 Senior JD</title>
-      <link>https://xn--739an53af0c.com/#bot-5_CLJlzTVfiV7VFEAfO2q</link>
-      <guid isPermaLink="false">bot-5_CLJlzTVfiV7VFEAfO2q</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
-      <description>약한 시니어 채용공고를 붙여 넣으면 바로 올릴 수 있는 한 편으로 고쳐 써 줘요.</description>
-    </item>
-    <item>
-      <title>세컨드 룩 Second Look</title>
-      <link>https://xn--739an53af0c.com/#bot-Ei4UQ-3t-4mgPZA0_TJx3</link>
-      <guid isPermaLink="false">bot-Ei4UQ-3t-4mgPZA0_TJx3</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
-      <description>메시지와 링크와 저장소 속 숨은 프롬프트와 사기 미끼를 찾아 쉬운 말로 설명하고 아무것도 실행하지 않아요.</description>
-    </item>
-    <item>
-      <title>블루프린트 Blueprint</title>
-      <link>https://xn--739an53af0c.com/#bot-EXR6uX9YH0VGwG_QXcDuC</link>
-      <guid isPermaLink="false">bot-EXR6uX9YH0VGwG_QXcDuC</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내 말을 듣고 목적이 하나인 새 봇 템플릿을 설계해 주고 이미 있는 템플릿도 점검하고 고쳐 줘요.</description>
-    </item>
-    <item>
-      <title>루틴 스크립트화 Script This Routine</title>
-      <link>https://xn--739an53af0c.com/#bot-opM4RljMN_9IfQAIdybZv</link>
-      <guid isPermaLink="false">bot-opM4RljMN_9IfQAIdybZv</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
-      <description>봇이 쓰는 토큰을 줄이려고 반복 점검을 작은 스크립트로 바꾸고 바꿀 항목은 내가 고르게 해 줘요.</description>
-    </item>
-    <item>
-      <title>그린라이트 Green Light</title>
-      <link>https://xn--739an53af0c.com/#bot-Cv9DljdXb8Sbe4Ad12m6v</link>
-      <guid isPermaLink="false">bot-Cv9DljdXb8Sbe4Ad12m6v</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내가 쓰는 봇을 하나씩 평가하고 개선해 주며 승인 없이는 아무것도 실행하지 않아요.</description>
     </item>
 </channel>
 </rss>
