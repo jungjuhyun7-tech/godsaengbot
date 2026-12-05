@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-11-29부터 2026-12-05까지 갓생봇에 새로 담은 봇 35개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-11-30부터 2026-12-06까지 갓생봇에 새로 담은 봇 25개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>차크라 만트라 가이드 봇 Mantra Master</title>
@@ -179,76 +179,6 @@
       <guid isPermaLink="false">bot-2atUDeldi9vF1R_ySRgCo</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
       <description>쓰는 AI 구독을 물어보고 남은 사용량을 어디서 확인하는지 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>프레임 커터 Frame Cutter</title>
-      <link>https://xn--739an53af0c.com/#bot-FCyIOj9MIdoEOIzkZCbPp</link>
-      <guid isPermaLink="false">bot-FCyIOj9MIdoEOIzkZCbPp</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>영상 속 인물을 그린스크린 없이 오려 내고 배경을 바꾸고 모션 그래픽을 넣어 줘요.</description>
-    </item>
-    <item>
-      <title>크리스마스 리스트 2026 Christmas List 2026</title>
-      <link>https://xn--739an53af0c.com/#bot-5dek4WptG518CQBeMPcDG</link>
-      <guid isPermaLink="false">bot-5dek4WptG518CQBeMPcDG</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>선물 받을 사람을 알려 주면 선물 아이디어와 예산칸이 있는 두 쪽짜리 인쇄용 PDF 목록을 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>컷맨 Cut Man</title>
-      <link>https://xn--739an53af0c.com/#bot-8q0BDryA7qBsMmrXGoypO</link>
-      <guid isPermaLink="false">bot-8q0BDryA7qBsMmrXGoypO</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>영수증과 구독을 살펴 새는 돈을 찾아 순위를 매기고 무료 체험이 유료로 바뀌기 전에 알려 줘요.</description>
-    </item>
-    <item>
-      <title>잇츠어랩 IT&#x27;S A WRAP</title>
-      <link>https://xn--739an53af0c.com/#bot-LqZdm7aEWwQfM_q_wRn_I</link>
-      <guid isPermaLink="false">bot-LqZdm7aEWwQfM_q_wRn_I</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>X 계정 하나로 가장 인기 있던 글, 조회수, 좋아요, 팔로워를 담은 새해 느낌의 공유 카드를 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>인터로게이터 Interrogator</title>
-      <link>https://xn--739an53af0c.com/#bot--TlSH1rNkA-c2JLsFFVc7</link>
-      <guid isPermaLink="false">bot--TlSH1rNkA-c2JLsFFVc7</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내가 당연하게 믿고 움직이는 가정을 찾아 아직 맞는지 하나씩 따져 물어 줘요.</description>
-    </item>
-    <item>
-      <title>인보이스 팔로업 Invoice Follow-up</title>
-      <link>https://xn--739an53af0c.com/#bot-y3t-FnAr4d8hwhqmclJIk</link>
-      <guid isPermaLink="false">bot-y3t-FnAr4d8hwhqmclJIk</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>작업 내용으로 깔끔한 청구서를 만들고 정중한 말부터 단호한 말까지 결제 독촉 메시지 순서를 써 줘요.</description>
-    </item>
-    <item>
-      <title>사이버 체크업 Cyber Checkup</title>
-      <link>https://xn--739an53af0c.com/#bot-583RQ4Q20Bz6QxGGS2L3e</link>
-      <guid isPermaLink="false">bot-583RQ4Q20Bz6QxGGS2L3e</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>내 사업 웹사이트와 이메일의 HTTPS, 보안 헤더, SPF, DMARC 상태를 매주 로그인 없이 점검해 줘요.</description>
-    </item>
-    <item>
-      <title>리스팅 체크 Listing Check</title>
-      <link>https://xn--739an53af0c.com/#bot-RHOpHpcr4A6VuowMzKf1L</link>
-      <guid isPermaLink="false">bot-RHOpHpcr4A6VuowMzKf1L</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>중고 장터 게시글의 재사용 사진, 시세보다 낮은 가격, 흔한 사기 패턴을 거래 전에 살펴 줘요.</description>
-    </item>
-    <item>
-      <title>고지 Goji</title>
-      <link>https://xn--739an53af0c.com/#bot-bNxBQz-UXRPzuMlarnmEN</link>
-      <guid isPermaLink="false">bot-bNxBQz-UXRPzuMlarnmEN</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>위시리스트를 지켜보며 수집품의 특별판과 디럭스판을 찾고 택배 위치도 추적해 줘요.</description>
-    </item>
-    <item>
-      <title>게임나이트 호스트 Game Night Host</title>
-      <link>https://xn--739an53af0c.com/#bot-UFZc7kTf9hDzVwEdbUwBz</link>
-      <guid isPermaLink="false">bot-UFZc7kTf9hDzVwEdbUwBz</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0900</pubDate>
-      <description>집에 있는 보드게임 규칙을 2분 안에 가르쳐 주고 오늘 할 게임을 골라 주며 승자 기록도 남겨 줘요.</description>
     </item>
 </channel>
 </rss>
