@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-01부터 2026-12-07까지 갓생봇에 새로 담은 봇 28개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-01부터 2026-12-07까지 갓생봇에 새로 담은 봇 29개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>폰 앱 정리 봇 App Organizer</title>
@@ -102,6 +102,13 @@
       <guid isPermaLink="false">bot-ywJoZ9Q8lVeWtwB97W07l</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
       <description>위키데이터, 내 프로필, 웹사이트 마크업에 정확한 사실을 연결해 줘요. 구글과 AI가 나를 믿을 만한 사람으로 알아보도록 도와요.</description>
+    </item>
+    <item>
+      <title>코드베이스 정원사 봇 samwise</title>
+      <link>https://xn--739an53af0c.com/#bot-XVhPCRTLUKviN4Lr4-AlP</link>
+      <guid isPermaLink="false">bot-XVhPCRTLUKviN4Lr4-AlP</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내 코드나 들어온 풀 리퀘스트에서 반복되는 실수와 코드 냄새를 찾아 정리해요. 고친 내용은 린트, 타입, 테스트 같은 규칙으로 남겨 같은 문제가 다시 안 생기게 하고, 정기 점검 일정도 잡아 줘요.</description>
     </item>
     <item>
       <title>차크라 만트라 가이드 봇 Mantra Master</title>
