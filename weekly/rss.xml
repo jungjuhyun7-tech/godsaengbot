@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-01부터 2026-12-07까지 갓생봇에 새로 담은 봇 29개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-02부터 2026-12-08까지 갓생봇에 새로 담은 봇 23개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>폰 앱 정리 봇 App Organizer</title>
@@ -165,48 +165,6 @@
       <guid isPermaLink="false">bot-lApU6thLN5QrAzAxK4aeT</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
       <description>현상금이 걸린 코드 작업, 해커톤, 상금 대회를 찾아서 솔직하게 검증해 줘요. 대상마다 사람이 검토할 깨끗한 제출물 하나를 준비해 줘요.</description>
-    </item>
-    <item>
-      <title>사용량 세이버</title>
-      <link>https://xn--739an53af0c.com/#bot-jQ8sPQbnCaXQdXV6CjTKL</link>
-      <guid isPermaLink="false">bot-jQ8sPQbnCaXQdXV6CjTKL</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>붙여 넣은 루틴이나 작업에서 컨텍스트와 불필요한 단계를 줄여 사용량을 아끼게 도와줘요.</description>
-    </item>
-    <item>
-      <title>반품 마감 알리미</title>
-      <link>https://xn--739an53af0c.com/#bot-Wy7nOrY1ESMP6jjn8FfJ1</link>
-      <guid isPermaLink="false">bot-Wy7nOrY1ESMP6jjn8FfJ1</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>주문 메일에서 반품과 교환 마감일을 챙겨 닫히기 전에 알려 줘요.</description>
-    </item>
-    <item>
-      <title>내 예약 페이지</title>
-      <link>https://xn--739an53af0c.com/#bot-FRSF9CznbSYTas2ECUDr4</link>
-      <guid isPermaLink="false">bot-FRSF9CznbSYTas2ECUDr4</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>나만의 예약 페이지를 만들어 줘요. 구글 캘린더 일정을 확인해 15분, 30분, 60분 예약 링크를 만들어 줘요.</description>
-    </item>
-    <item>
-      <title>구직 파트너</title>
-      <link>https://xn--739an53af0c.com/#bot-W0UC9NB2BDeyyzT4VuqgK</link>
-      <guid isPermaLink="false">bot-W0UC9NB2BDeyyzT4VuqgK</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>내 이력서를 바탕으로 맞는 채용 공고를 찾아 순위를 매기고 지원서를 준비해 줘요.</description>
-    </item>
-    <item>
-      <title>게임 결제 감시</title>
-      <link>https://xn--739an53af0c.com/#bot-KmXH8jh-JvLLljBJqVkpc</link>
-      <guid isPermaLink="false">bot-KmXH8jh-JvLLljBJqVkpc</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>영수증 메일에서 아이가 몰래 한 게임과 앱스토어 결제를 찾아내 알려 줘요.</description>
-    </item>
-    <item>
-      <title>AI 도구 업데이트 도우미</title>
-      <link>https://xn--739an53af0c.com/#bot-oq-mYZXM23ShlY7UbJWeB</link>
-      <guid isPermaLink="false">bot-oq-mYZXM23ShlY7UbJWeB</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>쓰는 코딩 AI 도구들이 최신 버전인지 확인하고 업데이트해 줘요.</description>
     </item>
 </channel>
 </rss>
