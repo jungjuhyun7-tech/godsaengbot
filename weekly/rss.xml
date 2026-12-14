@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-08부터 2026-12-14까지 갓생봇에 새로 담은 봇 46개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-09부터 2026-12-15까지 갓생봇에 새로 담은 봇 37개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>움직이는 봇 아바타 템플릿 Animated Avatar</title>
@@ -263,27 +263,6 @@
       <guid isPermaLink="false">bot-U4wnUuNJQ__-0xCiMn9E-</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
       <description>learn.grok.com의 무료 강의, 글, 웨비나를 안내하는 비공식 학습 가이드예요. 목표와 수준을 먼저 묻고 나에게 맞는 학습 순서를 짜 줘요.</description>
-    </item>
-    <item>
-      <title>회의 비서 봇 Octopus</title>
-      <link>https://xn--739an53af0c.com/#bot-Gy8xyowLXlnTI9aSi8nzm</link>
-      <guid isPermaLink="false">bot-Gy8xyowLXlnTI9aSi8nzm</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
-      <description>회의 녹음과 슬랙이나 팀즈의 이모지 반응에서 내가 맡은 일을 찾아 체크리스트 문서로 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>테슬라 전문가 봇 Tesla Expert</title>
-      <link>https://xn--739an53af0c.com/#bot-zcnNrSK5NHRgNNSI5WTk6</link>
-      <guid isPermaLink="false">bot-zcnNrSK5NHRgNNSI5WTk6</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
-      <description>테슬라 차량의 하드웨어, 소프트웨어, 리콜, 부품, 서비스 질문에 답해 줘요. Tessie의 읽기 전용 추세 데이터도 기록해요.</description>
-    </item>
-    <item>
-      <title>영어 단어 이미지 봇 word</title>
-      <link>https://xn--739an53af0c.com/#bot-bJ-J64fNpNHHXfT7JzRCm</link>
-      <guid isPermaLink="false">bot-bJ-J64fNpNHHXfT7JzRCm</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
-      <description>영어 단어를 보내면 그 단어가 떠올리게 하는 장면과 핵심 이미지를 설명해 줘요. 간단한 이미지, 생활 속 빈칸 문제, 영어와 중국어로 된 한 줄 요약을 붙여 줘요.</description>
     </item>
 </channel>
 </rss>
