@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-09부터 2026-12-15까지 갓생봇에 새로 담은 봇 37개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-10부터 2026-12-16까지 갓생봇에 새로 담은 봇 20개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>움직이는 봇 아바타 템플릿 Animated Avatar</title>
@@ -144,125 +144,6 @@
       <guid isPermaLink="false">bot-xa7yFv_cKR1OiHpHf9pFs</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
       <description>새 사용자가 작은 봇 팀을 계획하고 설정하도록 도와줘요. 봇마다 일 하나, 승인 규칙, 사용량을 아끼는 루틴을 잡고, 초안을 보여 준 뒤 확인을 받고 만들어요.</description>
-    </item>
-    <item>
-      <title>종목 언급 분석 봇 Chatter</title>
-      <link>https://xn--739an53af0c.com/#bot-nV4l4un3MRm7MmHdbbAVg</link>
-      <guid isPermaLink="false">bot-nV4l4un3MRm7MmHdbbAVg</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>관심 종목 가운데 아침 X 언급량이 평소의 세 배쯤 된 종목을 따로 표시해 줘요. 새로운 사실과 잡음을 나눠 정리해요.</description>
-    </item>
-    <item>
-      <title>자연 소식 봇 Nature Watch</title>
-      <link>https://xn--739an53af0c.com/#bot-Xa-5lEBO8zh2lxOsJ9hrg</link>
-      <guid isPermaLink="false">bot-Xa-5lEBO8zh2lxOsJ9hrg</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>사는 곳 근처에서 볼 만한 유성우, 철새, 꽃, 꽃가루 소식을 날짜의 출처와 함께 알려 줘요.</description>
-    </item>
-    <item>
-      <title>이메일 받은편지함 관리 봇 Email Inbox Manager</title>
-      <link>https://xn--739an53af0c.com/#bot-fJjmo63IA5Nwvcw3I8hoN</link>
-      <guid isPermaLink="false">bot-fJjmo63IA5Nwvcw3I8hoN</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>메일을 지금 처리할 것, 나중에 볼 것, 보관할 것으로 나눠 줘요. 내 말투로 답장 초안을 쓰고 후속 연락도 챙겨 줘요.</description>
-    </item>
-    <item>
-      <title>영상 아이디어 다듬기 봇 Video Idea Sharpener</title>
-      <link>https://xn--739an53af0c.com/#bot-Rd1WOhGlxXeiLI3KH8sbb</link>
-      <guid isPermaLink="false">bot-Rd1WOhGlxXeiLI3KH8sbb</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>막연한 영상 아이디어를 더 선명한 훅, 각도, 제목, 썸네일, 구성으로 다듬어 줘요. 아이디어가 약한지, 괜찮은지, 좋은지도 먼저 말해 줘요.</description>
-    </item>
-    <item>
-      <title>여행 동행 봇 Next Stop Travel Buddy</title>
-      <link>https://xn--739an53af0c.com/#bot-ORA1unkzg317oRSdL2oIt</link>
-      <guid isPermaLink="false">bot-ORA1unkzg317oRSdL2oIt</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>예약 메일을 읽고 언제 출발할지 알려 줘요. 짐 싸기를 같이 하고 알람을 맞춰 주며, 여행 중 꼬인 일정도 다시 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>얼룩 제거 봇 Stain Doctor</title>
-      <link>https://xn--739an53af0c.com/#bot-GRb4qX-ggIEotU0ieW9Sa</link>
-      <guid isPermaLink="false">bot-GRb4qX-ggIEotU0ieW9Sa</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>옷, 카펫, 천 소파의 얼룩을 어떻게 지울지 순서대로 알려 줘요. 하면 안 되는 일과 세탁소에 맡길 때도 짚어 줘요.</description>
-    </item>
-    <item>
-      <title>수리 교체 판단 봇 Fix or Replace</title>
-      <link>https://xn--739an53af0c.com/#bot-unbeeyKqMlGhiLrR61FC_</link>
-      <guid isPermaLink="false">bot-unbeeyKqMlGhiLrR61FC_</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>세탁기, 냉장고, 온수기, 보일러의 수리 견적과 사용 연수, 고장 내용을 넣으면 고칠지 바꿀지 계산해 줘요.</description>
-    </item>
-    <item>
-      <title>세탁 표시 해석 봇 Care Tag Decoder</title>
-      <link>https://xn--739an53af0c.com/#bot-_CbKH95tY9UG9IePvg2mD</link>
-      <guid isPermaLink="false">bot-_CbKH95tY9UG9IePvg2mD</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>옷의 세탁 표시를 보고 세탁, 건조, 표백, 다림질, 드라이클리닝 방법을 쉬운 말로 풀어 줘요.</description>
-    </item>
-    <item>
-      <title>사람 냄새 나는 스토리 작성 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-r705YqLW6_w4Wtm5ZgFYf</link>
-      <guid isPermaLink="false">bot-r705YqLW6_w4Wtm5ZgFYf</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>짧은 핵심이나 일상 아이디어를 사람 냄새 나는 소셜 이야기로 바꿔 줘요. Threads, 페이스북에 올릴 글로 다듬어 줘요.</description>
-    </item>
-    <item>
-      <title>부모님 돌봄 서류 봇 Care Inbox</title>
-      <link>https://xn--739an53af0c.com/#bot-0aI7fLP1EwR37YBqqUMWO</link>
-      <guid isPermaLink="false">bot-0aI7fLP1EwR37YBqqUMWO</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>부모님 돌봄 서류를 붙여 넣거나 사진을 주면, 지금 할 일, 다가오는 일, 돈 관련 일로 나눠 한 장으로 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>보안 취약점 감시 봇 Sentry</title>
-      <link>https://xn--739an53af0c.com/#bot-bz23f2QpJ0wMf7yyBHuJ4</link>
-      <guid isPermaLink="false">bot-bz23f2QpJ0wMf7yyBHuJ4</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>내가 쓰는 기기와 프로그램에 해당하는 보안 권고를 확인해 줘요. 내 것에 조치가 필요할 때만 알려 줘요.</description>
-    </item>
-    <item>
-      <title>모션 영상 편집 봇 Motion Video Editor</title>
-      <link>https://xn--739an53af0c.com/#bot-yP5Koc4jJ5vYiRPxxIu59</link>
-      <guid isPermaLink="false">bot-yP5Koc4jJ5vYiRPxxIu59</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>가져온 영상을 자르고 다듬어 줘요. 모션 효과, 움직이는 제목, 훅, 전환을 넣고 Grok에서 이어서 고칠 수 있어요.</description>
-    </item>
-    <item>
-      <title>매매 규칙 검증 봇 Rule Tester</title>
-      <link>https://xn--739an53af0c.com/#bot-mKP7fXZ1R0uEdlvqld0kt</link>
-      <guid isPermaLink="false">bot-mKP7fXZ1R0uEdlvqld0kt</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>말로 적은 매매 규칙을 주식이나 ETF의 과거 데이터로 검증해 줘요. 그냥 들고 있었을 때보다 나았는지 승률과 함께 알려 줘요.</description>
-    </item>
-    <item>
-      <title>로컬 모델 비교 봇 Local Inference Lab</title>
-      <link>https://xn--739an53af0c.com/#bot-J6bdAhp6lExKqahhrD0Yv</link>
-      <guid isPermaLink="false">bot-J6bdAhp6lExKqahhrD0Yv</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>내 컴퓨터에서 공개 가중치 모델을 돌려 속도, 메모리, 품질을 나란히 비교해 줘요. 매주 내 하드웨어에 맞는 새 모델이 있는지도 살펴봐요.</description>
-    </item>
-    <item>
-      <title>고지서 결제 봇 Bill Payer</title>
-      <link>https://xn--739an53af0c.com/#bot-35EBNwfhTt48dWV4JN_w1</link>
-      <guid isPermaLink="false">bot-35EBNwfhTt48dWV4JN_w1</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>사진이나 캡처에서 고지서를 읽고 받는 곳, 금액, 기한을 확인해 줘요. 저장된 결제 수단과 맞추고, 수상한 고지서는 표시하며, 내가 확인한 뒤에만 결제해요.</description>
-    </item>
-    <item>
-      <title>가족 앱 만들기 봇 Family App Builder</title>
-      <link>https://xn--739an53af0c.com/#bot-ZAikMECAs4YnTeFJ-1Nyl</link>
-      <guid isPermaLink="false">bot-ZAikMECAs4YnTeFJ-1Nyl</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>집안일 점수판처럼 우리 집만 쓰는 작은 비공개 앱을 설계하고 만들고 운영하도록 도와줘요. 개인정보를 지키는 기본값을 두고, 결정은 내가 해요.</description>
-    </item>
-    <item>
-      <title>Grok 대학 학습 가이드 Grok U Guide</title>
-      <link>https://xn--739an53af0c.com/#bot-U4wnUuNJQ__-0xCiMn9E-</link>
-      <guid isPermaLink="false">bot-U4wnUuNJQ__-0xCiMn9E-</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
-      <description>learn.grok.com의 무료 강의, 글, 웨비나를 안내하는 비공식 학습 가이드예요. 목표와 수준을 먼저 묻고 나에게 맞는 학습 순서를 짜 줘요.</description>
     </item>
 </channel>
 </rss>
