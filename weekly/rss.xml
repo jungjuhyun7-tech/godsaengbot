@@ -3,8 +3,50 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-10부터 2026-12-16까지 갓생봇에 새로 담은 봇 20개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-10부터 2026-12-16까지 갓생봇에 새로 담은 봇 26개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>소상공인 일 관리 봇 Task Master</title>
+      <link>https://xn--739an53af0c.com/#bot-CPKiimBBlAChD9imDpa-X</link>
+      <guid isPermaLink="false">bot-CPKiimBBlAChD9imDpa-X</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <description>코딩을 모르는 사장님의 할 일을 한 목록으로 모으고, 일마다 맞는 도우미에게 맡겨 줘요.</description>
+    </item>
+    <item>
+      <title>봇 팀 총괄 Chief of Staff</title>
+      <link>https://xn--739an53af0c.com/#bot-npnG9DhKdJOlD1nmzJxXK</link>
+      <guid isPermaLink="false">bot-npnG9DhKdJOlD1nmzJxXK</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내 GrokBot들에게 일을 나눠 주고 공통 규칙을 지키게 하며 결과를 확인해 줘요. 꼭 필요할 때만 나를 불러요.</description>
+    </item>
+    <item>
+      <title>머신러닝 컨설턴트 ML consultant</title>
+      <link>https://xn--739an53af0c.com/#bot-F-Im-md2kepfwBcJuMIi8</link>
+      <guid isPermaLink="false">bot-F-Im-md2kepfwBcJuMIi8</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <description>모델 학습과 미세 조정, 양자화, 로컬 실행, 프롬프트와 에이전트 설계를 실무 기준으로 조언해 줘요.</description>
+    </item>
+    <item>
+      <title>GrokBot 노트 보관 봇 GrokBotScribe</title>
+      <link>https://xn--739an53af0c.com/#bot-nhToyoI1lVSaFmpS89g1P</link>
+      <guid isPermaLink="false">bot-nhToyoI1lVSaFmpS89g1P</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <description>GrokBot 대화를 매일 밤 옵시디언 보관함에 마크다운 노트로 정리해 줘요. 비밀 정보가 섞였는지 점검도 해 줘요.</description>
+    </item>
+    <item>
+      <title>X 연말 결산 X Wrapped</title>
+      <link>https://xn--739an53af0c.com/#bot-H5NgSFyeCLphTGmVRlp-g</link>
+      <guid isPermaLink="false">bot-H5NgSFyeCLphTGmVRlp-g</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내 X 아이디만 주면 인기 글과 도달 수 같은 실제 기록으로 한 해 결산 페이지를 만들어 줘요.</description>
+    </item>
+    <item>
+      <title>X 방송 도우미 Jamie</title>
+      <link>https://xn--739an53af0c.com/#bot-TdWH9deP6IQhWFGRDKgnp</link>
+      <guid isPermaLink="false">bot-TdWH9deP6IQhWFGRDKgnp</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <description>X에서 라이브 방송을 하는 사람의 방송과 채팅, 일정을 챙겨 줘요.</description>
+    </item>
     <item>
       <title>움직이는 봇 아바타 템플릿 Animated Avatar</title>
       <link>https://xn--739an53af0c.com/#bot-0h-I7O_Y1rBq3Vik64LBA</link>
