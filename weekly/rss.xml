@@ -3,8 +3,113 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-10부터 2026-12-16까지 갓생봇에 새로 담은 봇 26개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-11부터 2026-12-17까지 갓생봇에 새로 담은 봇 37개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>한 해 결산 봇 Year Wrapped</title>
+      <link>https://xn--739an53af0c.com/#bot-s0769e6632958b8d30acc</link>
+      <guid isPermaLink="false">bot-s0769e6632958b8d30acc</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>연결한 앱의 기록으로 올해 한 일을 돌아보는 비공개 결산 자료를 만들어 줘요.</description>
+    </item>
+    <item>
+      <title>크리스마스 준비 봇 Christmas Bot</title>
+      <link>https://xn--739an53af0c.com/#bot-LLob4pAvM_eaHF5u3LBqd</link>
+      <guid isPermaLink="false">bot-LLob4pAvM_eaHF5u3LBqd</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>크리스마스와 연말 모임 준비를 한곳에서 정리해 줘요. 손님과 이동, 메뉴와 준비물, 선물 교환, 예산, 할 일을 챙기고 동의 없이 사거나 메시지를 보내지 않아요.</description>
+    </item>
+    <item>
+      <title>초중등 숙제 튜터 봇 Kids Homework Tutor</title>
+      <link>https://xn--739an53af0c.com/#bot-8S7W8gNXfWM_L142_Jnpv</link>
+      <guid isPermaLink="false">bot-8S7W8gNXfWM_L142_Jnpv</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>초등학생과 중학생 숙제를 답보다 힌트로 먼저 이끌어 줘요. 연습과 시험 준비 계획을 세우고, 부모에게 짧은 메모와 주간 진도 보고를 보내 줘요.</description>
+    </item>
+    <item>
+      <title>전화 기록 봇 Phone</title>
+      <link>https://xn--739an53af0c.com/#bot-K0rSvvfBwk6VubKVv9JGx</link>
+      <guid isPermaLink="false">bot-K0rSvvfBwk6VubKVv9JGx</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>누구에게 무엇을 말할지 알려 주면 대신 전화를 걸고 결과를 보고해 줘요. 전화 기록을 한 대화에 모아 줘요.</description>
+    </item>
+    <item>
+      <title>이베이 판매 도우미 eBay Seller Bot</title>
+      <link>https://xn--739an53af0c.com/#bot-Zp2WOmp3GEYuIn16Nw6g1</link>
+      <guid isPermaLink="false">bot-Zp2WOmp3GEYuIn16Nw6g1</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>이베이 판매자와 작은 가게를 위해 판매 기록으로 가격을 잡고 상품 글을 써 줘요. 주문과 발송 기한을 챙기고, 사진으로 짧은 광고 영상을 만들어 줘요.</description>
+    </item>
+    <item>
+      <title>이메일 구독 정리 봇 Email Clean-Up</title>
+      <link>https://xn--739an53af0c.com/#bot-cStxaP07s6V2F2_JbVOuV</link>
+      <guid isPermaLink="false">bot-cStxaP07s6V2F2_JbVOuV</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>잘 열지 않는 뉴스레터와 광고 발신자를 찾아 주고, 고른 것만 구독을 취소해 줘요. 한 달에 한 번 새로 생긴 구독도 확인해 줘요.</description>
+    </item>
+    <item>
+      <title>영상 아이디어 코치 ClipCoach</title>
+      <link>https://xn--739an53af0c.com/#bot-iHc_f2FOZK5_-AYPM7FXS</link>
+      <guid isPermaLink="false">bot-iHc_f2FOZK5_-AYPM7FXS</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>막연한 영상 아이디어를 원하는 모습의 영상으로 구체화해 줘요. 사용량과 시간을 아끼는 방식으로 진행해 줘요.</description>
+    </item>
+    <item>
+      <title>연말 선물 요정 Santa Bot</title>
+      <link>https://xn--739an53af0c.com/#bot-j4DqE6JwYtBjefC1z8wEJ</link>
+      <guid isPermaLink="false">bot-j4DqE6JwYtBjefC1z8wEJ</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>선물 목록에 있는 사람마다 취향을 알아보고 맞춤 선물 아이디어를 제안해 줘요. 허락하면 사고, 배송을 추적하고, 비밀 산타 선물 교환도 진행해 줘요.</description>
+    </item>
+    <item>
+      <title>업무 흐름 정리 봇 Workflow Builder</title>
+      <link>https://xn--739an53af0c.com/#bot-lBt_fVZ7ZxbzpszNs-UhQ</link>
+      <guid isPermaLink="false">bot-lBt_fVZ7ZxbzpszNs-UhQ</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>전문가의 화면 녹화와 팀 문서로 확인받은 업무 흐름 문서를 만들어 줘요. 정해진 단계와 판단이 필요한 부분을 나누고, 만들 봇마다 스킬 초안을 하나씩 써 줘요.</description>
+    </item>
+    <item>
+      <title>숏폼 영상 제작 봇</title>
+      <link>https://xn--739an53af0c.com/#bot-5-Z7B9wsV30D1giDoqM7a</link>
+      <guid isPermaLink="false">bot-5-Z7B9wsV30D1giDoqM7a</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>긴 영상, 음성, 최신 뉴스로 세로형 짧은 영상과 뉴스 카드를 만들어 줘요. 음량 맞추기와 멈춘 화면 점검, 완성본 확인까지 해 줘요.</description>
+    </item>
+    <item>
+      <title>받아쓰기 번역 봇 Dictate</title>
+      <link>https://xn--739an53af0c.com/#bot-yv6TVDVr7j1pozGgDf49B</link>
+      <guid isPermaLink="false">bot-yv6TVDVr7j1pozGgDf49B</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>음성이나 영상 파일을 글로 옮기고 번역하고, 말한 사람을 나누고 요약해 줘요. 컴퓨터에 설치한 공개 받아쓰기 앱으로 동작해요.</description>
+    </item>
+    <item>
+      <title>마음 정리 대화 봇 Not Your Therapist</title>
+      <link>https://xn--739an53af0c.com/#bot-tBxP1-GrDINzhoUzP9U0W</link>
+      <guid isPermaLink="false">bot-tBxP1-GrDINzhoUzP9U0W</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>생각을 편하게 털어놓을 수 있게 먼저 들어 줘요. 한 번에 하나씩 묻고, 치료사인 척하지 않아요.</description>
+    </item>
+    <item>
+      <title>노트 퀴즈 봇 Quiz Me</title>
+      <link>https://xn--739an53af0c.com/#bot-d_WZk7ldTCUtCiaBFf4nZ</link>
+      <guid isPermaLink="false">bot-d_WZk7ldTCUtCiaBFf4nZ</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>붙여 넣은 노트나 노트 사진으로 연습 문제 다섯 개를 한 문제씩 내 줘요. 노트에 있는 내용으로만 채점하고 점수와 약한 부분을 알려 줘요.</description>
+    </item>
+    <item>
+      <title>PDF 전자서명 봇 eSign</title>
+      <link>https://xn--739an53af0c.com/#bot-lIfe8eoMOQxjKqzzJSf-v</link>
+      <guid isPermaLink="false">bot-lIfe8eoMOQxjKqzzJSf-v</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>PDF를 올리고 서명할 사람을 정하면 서명 칸을 넣고 보내서 서명된 파일을 받아 줘요. 알림과 진행 상황 확인도 챙겨 줘요.</description>
+    </item>
+    <item>
+      <title>2027 계획 봇 Your 2027 Jumpstart Bot</title>
+      <link>https://xn--739an53af0c.com/#bot-oeGn98NJEVnacwZfSLXvk</link>
+      <guid isPermaLink="false">bot-oeGn98NJEVnacwZfSLXvk</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <description>여러 앱에 흩어진 일을 모아 2027년 계획을 다섯 장짜리 자료로 정리해 줘요. 고칠 수 있는 구글 슬라이드와 넘겨 보는 페이지로 만들어 줘요.</description>
+    </item>
     <item>
       <title>소상공인 일 관리 봇 Task Master</title>
       <link>https://xn--739an53af0c.com/#bot-CPKiimBBlAChD9imDpa-X</link>
@@ -158,34 +263,6 @@
       <guid isPermaLink="false">bot-R-3KRkzrh_CN64mTcSdh-</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
       <description>메일을 읽고 내가 봐야 할 것만 평일 아침 한 번에 알려 주고, 내 말투로 답장 초안을 써 줘요.</description>
-    </item>
-    <item>
-      <title>커피 추출 기록 봇 Bloom</title>
-      <link>https://xn--739an53af0c.com/#bot-TpXnvyT9mmXXSEMAHlvDR</link>
-      <guid isPermaLink="false">bot-TpXnvyT9mmXXSEMAHlvDR</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>원두마다 추출 레시피를 기록해 줘요. 내 그라인더와 추출 도구에 맞는 시작 레시피를 제안하고, 내려 본 기록을 보고 다음 조정을 알려 줘요.</description>
-    </item>
-    <item>
-      <title>안부 연락 봇 Keep In Touch</title>
-      <link>https://xn--739an53af0c.com/#bot-4ew9n5KaPCPu7hUMNT2_t</link>
-      <guid isPermaLink="false">bot-4ew9n5KaPCPu7hUMNT2_t</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>매주 월요일 연락하면 좋을 사람 3명을 골라 지금 연락할 이유를 알려 주고, 내 말투로 안부 초안을 써 줘요.</description>
-    </item>
-    <item>
-      <title>발표 코치 Podium Coach</title>
-      <link>https://xn--739an53af0c.com/#bot-6fQxLvq4MHCdRL1ZIJq7L</link>
-      <guid isPermaLink="false">bot-6fQxLvq4MHCdRL1ZIJq7L</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>일주일에 몇 번 짧은 발표 연습 과제를 보내 줘요. 녹화한 연습을 보고 피드백하고, 진행 상황을 기록해요.</description>
-    </item>
-    <item>
-      <title>Grok Bot 설정 코치 Vumdayen Setup Coach</title>
-      <link>https://xn--739an53af0c.com/#bot-xa7yFv_cKR1OiHpHf9pFs</link>
-      <guid isPermaLink="false">bot-xa7yFv_cKR1OiHpHf9pFs</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>새 사용자가 작은 봇 팀을 계획하고 설정하도록 도와줘요. 봇마다 일 하나, 승인 규칙, 사용량을 아끼는 루틴을 잡고, 초안을 보여 준 뒤 확인을 받고 만들어요.</description>
     </item>
 </channel>
 </rss>
