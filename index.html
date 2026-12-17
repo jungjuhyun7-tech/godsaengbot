@@ -3468,12 +3468,12 @@ html[data-s21] #gs-s13b{
 <!--/gs-home-trim-stubs-->
 
 <section class="w fbk" id="feedback"><details class="fbd" id="fbd"><summary class="fbsum">💬 요청이나 개선 의견 보내기</summary><div class="sh"><h2 data-i="fbh">요청과 개선 의견</h2><small data-i="fbs">찾는 봇, 고쳤으면 하는 점, 오류를 알려 주세요. 하나하나 읽어요.</small></div>
-<form name="feedback" method="POST" action="https://docs.google.com/forms/d/e/1FAIpQLSduAY03SKflK_rYjCMrRhxpLCGlKC7d_jImKHawahrUxG_xDQ/formResponse" target="_blank" id="fbf">
+<form name="feedback" method="POST" action="https://docs.google.com/forms/d/e/1FAIpQLScr6qj4c3IusFalM7N2GDESOjZhjEmHnkJ7nJ2o1I_A61AhSA/formResponse" target="_blank" id="fbf">
 <p class="fbhp"><label>비워 두세요 <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <fieldset class="fbt"><legend data-i="fbtl">어떤 의견인가요</legend>
-<label><input type="radio" name="entry.548636116" value="봇 요청" checked><span data-i="fbt1">봇 요청</span></label><label><input type="radio" name="entry.548636116" value="개선 의견"><span data-i="fbt2">개선 의견</span></label><label><input type="radio" name="entry.548636116" value="오류 신고"><span data-i="fbt3">오류 신고</span></label></fieldset>
-<label class="fbl"><span data-i="fbml">내용</span><textarea name="entry.1637725750" id="fbm" required maxlength="2000" rows="5"></textarea></label>
-<label class="fbl"><span data-i="fbel">이메일 (선택)</span><input type="email" name="entry.967078310" id="fbe" autocomplete="email"></label>
+<label><input type="radio" name="entry.1872126297" value="봇 요청" checked><span data-i="fbt1">봇 요청</span></label><label><input type="radio" name="entry.1872126297" value="개선 의견"><span data-i="fbt2">개선 의견</span></label><label><input type="radio" name="entry.1872126297" value="오류 신고"><span data-i="fbt3">오류 신고</span></label></fieldset>
+<label class="fbl"><span data-i="fbml">내용</span><textarea name="entry.1938814988" id="fbm" required maxlength="2000" rows="5"></textarea></label>
+<label class="fbl"><span data-i="fbel">이메일 (선택)</span><input type="email" name="entry.76082684" id="fbe" autocomplete="email"></label>
 <p class="fbp" data-i="fbpv">이메일은 적지 않아도 돼요. 적어 주시면 답장할 때만 쓰고 다른 곳에 쓰거나 공유하지 않아요.</p>
 <button class="r fbb" type="submit" data-i="fbsb">보내기</button><p class="fbmsg" id="fbmsg" role="status" aria-live="polite"></p></form>
 <div class="fbok" id="fbok" hidden><b data-i="fbth">고마워요! 잘 받았어요.</b><p data-i="fbth2">보내 주신 의견은 갓생봇을 고치는 데 바로 쓸게요.</p><button class="o" type="button" onclick="fbAgain()" data-i="fbag">하나 더 보내기</button></div></details></section><script>(function(){var d=document.getElementById('fbd');function o(){if(location.hash==='#feedback'||/[?&]fb=ok/.test(location.search))d.open=true}o();addEventListener('hashchange',o);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$="#feedback"]');if(a)d.open=true})})();</script>
@@ -3832,12 +3832,12 @@ const _g2=gacha;gacha=function(){if(document.getElementById('gbtn').disabled)ret
 if(TD)showT(TD);
 </script><script>
 (function(){const f=document.getElementById('fbf');if(!f)return;const ok=document.getElementById('fbok'),msg=document.getElementById('fbmsg');
-function done(){f.hidden=true;ok.hidden=false;if(window.gtag)gtag('event','feedback_submit',{type:(new FormData(f)).get('entry.548636116')})}
+function done(){f.hidden=true;ok.hidden=false;if(window.gtag)gtag('event','feedback_submit',{type:(new FormData(f)).get('entry.1872126297')})}
 window.fbAgain=function(){f.reset();ok.hidden=true;f.hidden=false};
 if(/[?&]fb=ok/.test(location.search)){f.hidden=true;ok.hidden=false}
 f.addEventListener('submit',function(e){if(!window.fetch)return;e.preventDefault();msg.textContent='';const b=f.querySelector('.fbb');b.disabled=true;
 const fd=new FormData(f);if(fd.get('bot-field')){b.disabled=false;done();return}fd.delete('bot-field');
-fetch('https://docs.google.com/forms/d/e/1FAIpQLSduAY03SKflK_rYjCMrRhxpLCGlKC7d_jImKHawahrUxG_xDQ/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams(fd)})
+fetch('https://docs.google.com/forms/d/e/1FAIpQLScr6qj4c3IusFalM7N2GDESOjZhjEmHnkJ7nJ2o1I_A61AhSA/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams(fd)})
 .then(()=>{done()}).catch(()=>{msg.textContent=L==='en'?'Could not send. Please try again in a moment.':'보내지 못했어요. 잠시 뒤 다시 시도해 주세요.'}).finally(()=>{b.disabled=false})});
 document.querySelectorAll('a[href="#req"]').forEach(a=>a.setAttribute('href','#feedback'));
 })();
