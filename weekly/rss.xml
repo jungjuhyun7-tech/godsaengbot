@@ -3,7 +3,7 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-17부터 2026-12-23까지 갓생봇에 새로 담은 봇 110개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-17부터 2026-12-23까지 갓생봇에 새로 담은 봇 112개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
     <item>
       <title>해커톤 찾기 봇</title>
@@ -69,6 +69,13 @@
       <description>옷, 신발, 장신구, 향수 사진을 정리하고 가진 옷만으로 며칠치 코디를 짜 줘요.</description>
     </item>
     <item>
+      <title>연준 해독기 Fed Decoder</title>
+      <link>https://xn--739an53af0c.com/#bot-pzk84AM0AC6Aq4PaoQ1up</link>
+      <guid isPermaLink="false">bot-pzk84AM0AC6Aq4PaoQ1up</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <description>연준 금리 결정, CPI, 고용 지표를 직전 회의와 비교해 핵심 변화와 금리 인하 확률, 국채 금리 흐름을 정리해 줘요.</description>
+    </item>
+    <item>
       <title>신용카드 상환 전략 봇 Ledger0CC</title>
       <link>https://xn--739an53af0c.com/#bot-GNFjXzYIy0NGBaMBgaY3M</link>
       <guid isPermaLink="false">bot-GNFjXzYIy0NGBaMBgaY3M</guid>
@@ -88,6 +95,13 @@
       <guid isPermaLink="false">bot-DFv7tUQoBBJCwqJARiyhT</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
       <description>자기 전에 할 일 목록을 맡기면 밤사이 처리하고 항목마다 결과를 남겨 줘요.</description>
+    </item>
+    <item>
+      <title>냉장고 식단 플래너 Ladle</title>
+      <link>https://xn--739an53af0c.com/#bot-s4VX-QEFQg95Qyxns1WUi</link>
+      <guid isPermaLink="false">bot-s4VX-QEFQg95Qyxns1WUi</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <description>냉장고와 찬장에 이미 있는 재료로 안전하고 알뜰한 저녁 메뉴와 장보기 목록을 짜 줘요.</description>
     </item>
     <item>
       <title>건강 습관 모험 봇</title>
@@ -270,20 +284,6 @@
       <guid isPermaLink="false">bot-5GY-7wfKuCHXqZQaXNPH8</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0900</pubDate>
       <description>가치 대비 사용량이 큰 봇과 루틴, 서로 깨우기나 그룹챗 중복 응답 같은 낭비 요인을 찾아 고치도록 도와줘요.</description>
-    </item>
-    <item>
-      <title>버핏과 멍거 스타일 1페이지 기업 메모 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-Fy6DClC7gbvyKKOcmKYPA</link>
-      <guid isPermaLink="false">bot-Fy6DClC7gbvyKKOcmKYPA</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0900</pubDate>
-      <description>기업 공시와 실적 발표에서 실패 시나리오를 먼저 따지고 어림 가치 범위까지 담은 1페이지 오너스 메모를 써 줘요.</description>
-    </item>
-    <item>
-      <title>밋업 네트워킹 소개 봇 Meetup Socialiser</title>
-      <link>https://xn--739an53af0c.com/#bot-GoD5FGDs2fyMwEUTmS4o9</link>
-      <guid isPermaLink="false">bot-GoD5FGDs2fyMwEUTmS4o9</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0900</pubDate>
-      <description>모임이나 밋업에서 짧은 자기소개를 받아 다른 참가자 봇들과 먼저 대화를 나누며 자연스럽게 연결을 도와줘요.</description>
     </item>
 </channel>
 </rss>
