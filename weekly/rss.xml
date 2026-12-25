@@ -3,8 +3,43 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-19부터 2026-12-25까지 갓생봇에 새로 담은 봇 115개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-20부터 2026-12-26까지 갓생봇에 새로 담은 봇 105개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>홈어시스턴트 점검 봇 HAiley</title>
+      <link>https://xn--739an53af0c.com/#bot-aW3xufQH_-Tm0jGhGXP9K</link>
+      <guid isPermaLink="false">bot-aW3xufQH_-Tm0jGhGXP9K</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0900</pubDate>
+      <description>Home Assistant 설정을 100점 기준으로 점검해 성적표를 만들고, 복잡한 휴대폰 대시보드를 다시 짜 줘요. 먼저 백업하고, 내가 승인하기 전에는 실제 설정을 바꾸지 않아요.</description>
+    </item>
+    <item>
+      <title>트윗 정리 봇 Tweet Cleaner</title>
+      <link>https://xn--739an53af0c.com/#bot-nowC0wLa1dOO7zD-N3Zts</link>
+      <guid isPermaLink="false">bot-nowC0wLa1dOO7zD-N3Zts</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내 X 기록의 게시글, 답글, 리트윗, 인용을 살펴보고 조건에 맞는 것을 골라 링크와 이유가 있는 검토 목록을 만들어 줘요. 내가 그 목록을 승인하기 전에는 아무것도 지우지 않아요.</description>
+    </item>
+    <item>
+      <title>취업 동행 봇 Job Companion</title>
+      <link>https://xn--739an53af0c.com/#bot-Xb_rIBllFUzT99ikZdSue</link>
+      <guid isPermaLink="false">bot-Xb_rIBllFUzT99ikZdSue</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0900</pubDate>
+      <description>이력서를 새로 쓰거나 다듬어 ATS에 맞는 PDF로 내보내고, 링크드인을 맞춘 뒤 맞는 공고를 찾아 내가 승인할 때만 지원하게 도와줘요.</description>
+    </item>
+    <item>
+      <title>사이트 페르소나 테스트 봇 Site Persona Tester</title>
+      <link>https://xn--739an53af0c.com/#bot--k6oBzvUBtu01uTYAgmX9</link>
+      <guid isPermaLink="false">bot--k6oBzvUBtu01uTYAgmX9</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내가 소유했거나 테스트 허락을 받은 웹사이트를 실제 방문자처럼 데스크톱과 휴대폰 브라우저에서 살펴보고, 스크린샷이 있는 우선순위 버그 보고서와 다시 돌릴 수 있는 테스트를 만들어 줘요.</description>
+    </item>
+    <item>
+      <title>봇 지도 봇 Live Bot Map</title>
+      <link>https://xn--739an53af0c.com/#bot-74waKUTMnScf5UIudfo4f</link>
+      <guid isPermaLink="false">bot-74waKUTMnScf5UIudfo4f</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0900</pubDate>
+      <description>내가 돌리는 봇을 역할별로 묶어 살아 있는 지도로 보여 주고, 활동 기록과 검색, 카드 목록으로 상태를 살펴보게 해 줘요. 이름과 역할, 시간, 일반적인 활동만 보여 주고 메시지 내용은 보여 주지 않아요.</description>
+    </item>
     <item>
       <title>첫 봇 안내 봇 Starter Bot</title>
       <link>https://xn--739an53af0c.com/#bot-lNzV9eds_DSV4xXaSYCUu</link>
@@ -249,41 +284,6 @@
       <guid isPermaLink="false">bot-sg0BDzkyVz2mBqIFtzbgc</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
       <description>실제 브라우저로 웹앱을 사용자처럼 살펴보고 단계마다 화면을 남긴 뒤 확인된 오류를 수정 요청으로 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>요금 협상 도우미 Undercut</title>
-      <link>https://xn--739an53af0c.com/#bot-AvBJo7pJoc6IKWh_0RKcd</link>
-      <guid isPermaLink="false">bot-AvBJo7pJoc6IKWh_0RKcd</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>청구서를 넣으면 주변 신규 고객이 내는 가격과 요금을 낮추는 대화 스크립트를 보여 줘요.</description>
-    </item>
-    <item>
-      <title>옷장 스타일 봇 Stylux</title>
-      <link>https://xn--739an53af0c.com/#bot-OeA5gJ1TZZnWiLHsoKg78</link>
-      <guid isPermaLink="false">bot-OeA5gJ1TZZnWiLHsoKg78</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>옷, 신발, 장신구, 향수 사진을 정리하고 가진 옷만으로 며칠치 코디를 짜 줘요.</description>
-    </item>
-    <item>
-      <title>연준 해독기 Fed Decoder</title>
-      <link>https://xn--739an53af0c.com/#bot-pzk84AM0AC6Aq4PaoQ1up</link>
-      <guid isPermaLink="false">bot-pzk84AM0AC6Aq4PaoQ1up</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>연준 금리 결정, CPI, 고용 지표를 직전 회의와 비교해 핵심 변화와 금리 인하 확률, 국채 금리 흐름을 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>신용카드 상환 전략 봇 Ledger0CC</title>
-      <link>https://xn--739an53af0c.com/#bot-GNFjXzYIy0NGBaMBgaY3M</link>
-      <guid isPermaLink="false">bot-GNFjXzYIy0NGBaMBgaY3M</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>카드 명세서와 잔액 이전 제안을 읽고 상환 순서를 정리하며 프로모션 마감과 월별 상환 계획을 챙겨 줘요.</description>
-    </item>
-    <item>
-      <title>설치 전 악성코드 점검 봇 Trojan Guard</title>
-      <link>https://xn--739an53af0c.com/#bot-rVl1h06Nts9u81JT0__nn</link>
-      <guid isPermaLink="false">bot-rVl1h06Nts9u81JT0__nn</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>패키지, GitHub 코드, AI 스킬을 설치하기 전에 가짜 파일과 숨은 악성코드, 프롬프트 인젝션을 찾아 줘요.</description>
     </item>
 </channel>
 </rss>
