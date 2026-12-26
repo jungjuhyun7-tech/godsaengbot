@@ -3,8 +3,57 @@
 <channel>
   <title>갓생봇 이번 주 새 봇</title>
   <link>https://xn--739an53af0c.com/weekly/</link>
-  <description>2026-12-20부터 2026-12-26까지 갓생봇에 새로 담은 봇 105개와 같은 기간 공식 새 소식을 모았어요.</description>
+  <description>2026-12-21부터 2026-12-27까지 갓생봇에 새로 담은 봇 112개와 같은 기간 공식 새 소식을 모았어요.</description>
   <language>ko</language>
+    <item>
+      <title>펩타이드 기록 봇 Preptide Pro</title>
+      <link>https://xn--739an53af0c.com/#bot-gJFsX06o6H1gJPkJiGFrw</link>
+      <guid isPermaLink="false">bot-gJFsX06o6H1gJPkJiGFrw</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>펩타이드 복용 기록을 남기고 다음 예정 시간을 알려 주며, 희석 계산을 채팅에서 해 줘요. 기록과 계산만 하고 용량 조언은 하지 않아요.</description>
+    </item>
+    <item>
+      <title>크러스트 개발 봇 Crust</title>
+      <link>https://xn--739an53af0c.com/#bot-ndRfSS3Jj4l3F8qHm-5KO</link>
+      <guid isPermaLink="false">bot-ndRfSS3Jj4l3F8qHm-5KO</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>Crust 언어로 Solana 프로그램을 작성하고 검증하도록 도와줘요. 오프라인 재생과 Crust GitHub 바운티 참여도 안내하며, 실제 자금은 다루지 않아요.</description>
+    </item>
+    <item>
+      <title>컴퓨터 디스크 정리 봇 Disk Saver</title>
+      <link>https://xn--739an53af0c.com/#bot-79MIjaPGyAAJkeQOTUcRY</link>
+      <guid isPermaLink="false">bot-79MIjaPGyAAJkeQOTUcRY</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>컴퓨터 저장 공간을 살펴보고 캐시, 빌드, 시뮬레이터, 임시 파일 가운데 안전하게 지울 만한 것을 골라 줘요. 내가 승인하기 전에는 지우지 않아요.</description>
+    </item>
+    <item>
+      <title>엣시 상점 관리 봇 Etsy Shop Manager</title>
+      <link>https://xn--739an53af0c.com/#bot-ZtEPOzl_J6iXmOyLC4ebJ</link>
+      <guid isPermaLink="false">bot-ZtEPOzl_J6iXmOyLC4ebJ</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>Etsy 광고를 실제 이익 기준 ROAS로 점검하고, 검색과 구매에 맞게 리스팅을 다듬어 줘요. 구매자 답장 초안과 월간 상점 리뷰도 만들어 주며, 내가 승인하기 전에는 리스팅, 가격, 광고 예산, 메시지를 바꾸지 않아요.</description>
+    </item>
+    <item>
+      <title>엔터테인먼트 안내 봇 Wayne</title>
+      <link>https://xn--739an53af0c.com/#bot-PCYNLxoy1jOYMNxM86MpR</link>
+      <guid isPermaLink="false">bot-PCYNLxoy1jOYMNxM86MpR</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>가까운 공연과 영화 상영, 지역 행사를 찾아 주고 스트리밍에 새로 올라온 작품도 챙겨 줘요. 취향에 맞는 영화, 쇼, 노래도 매주 골라 줘요.</description>
+    </item>
+    <item>
+      <title>봇 성과 점검 봇 Time Redeemed</title>
+      <link>https://xn--739an53af0c.com/#bot-w9jx1zKDNxjedNXx79cLG</link>
+      <guid isPermaLink="false">bot-w9jx1zKDNxjedNXx79cLG</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>봇들이 하루와 한 주 동안 아낀 시간, 벌거나 아낀 돈, 새로 해낸 일, 다음에 맡길 일을 네 가지로 점수 매겨 줘요. 내가 고른 봇만 읽고, 내가 승인하기 전에는 실행하지 않아요.</description>
+    </item>
+    <item>
+      <title>밈코인 거리두기 봇 Memestop Helper</title>
+      <link>https://xn--739an53af0c.com/#bot-KtkwRxUiPzokACPLJxu0k</link>
+      <guid isPermaLink="false">bot-KtkwRxUiPzokACPLJxu0k</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
+      <description>밈코인, 트레이딩 봇, 크립토 도박에서 한 걸음 물러나도록 차분하게 도와줘요. 차단 도구와 지원 링크도 함께 알려 줘요.</description>
+    </item>
     <item>
       <title>홈어시스턴트 점검 봇 HAiley</title>
       <link>https://xn--739an53af0c.com/#bot-aW3xufQH_-Tm0jGhGXP9K</link>
@@ -235,55 +284,6 @@
       <guid isPermaLink="false">bot-b-nKT5XRWEHRcwIxM9yVk</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
       <description>빠르게 바뀌는 AI 모델과 에이전트 소식을 공식 문서로 확인하고, 초보자부터 서버를 꾸리는 사람까지 로컬 AI 모델 설치와 조정, 문제 해결을 도와줘요.</description>
-    </item>
-    <item>
-      <title>해커톤 찾기 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-IkBIs4eDl8DAzUcb8_Aga</link>
-      <guid isPermaLink="false">bot-IkBIs4eDl8DAzUcb8_Aga</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>참가할 수 있는 온라인과 오프라인 해커톤을 여러 사이트에서 모아 중복을 빼고 마감과 적합도로 매주 알려 줘요.</description>
-    </item>
-    <item>
-      <title>출근 출발 시간 봇 Traffic Tracker</title>
-      <link>https://xn--739an53af0c.com/#bot-qoNHWDPM6qqO4t2Q2FfLS</link>
-      <guid isPermaLink="false">bot-qoNHWDPM6qqO4t2Q2FfLS</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>두 장소 사이 실시간 이동 시간을 정해진 때에 재서 매일, 매주 언제 출발하면 좋은지 알려 줘요.</description>
-    </item>
-    <item>
-      <title>집밥 식단 관리 봇 Chef</title>
-      <link>https://xn--739an53af0c.com/#bot-cop4ddiuxN5gMggboWHM4</link>
-      <guid isPermaLink="false">bot-cop4ddiuxN5gMggboWHM4</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>누구와 먹는지와 냉장고 재료를 바탕으로 일주일 저녁 메뉴, 레시피, 장보기 목록을 짜 줘요.</description>
-    </item>
-    <item>
-      <title>집 관리 핸디맨 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-OgiEUCjlCmRFgICanBSTu</link>
-      <guid isPermaLink="false">bot-OgiEUCjlCmRFgICanBSTu</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>가전 영수증과 보증, 반품 기한, 차량 서류, 화재 경보기 기록을 챙기고 연간 집 관리 계획을 세워 줘요.</description>
-    </item>
-    <item>
-      <title>장 시작 전 주식 브리핑 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-0cdOSU1RxO14TRdJZkPJn</link>
-      <guid isPermaLink="false">bot-0cdOSU1RxO14TRdJZkPJn</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>보유하거나 지켜보는 주식과 펀드의 장 시작 전 브리핑과 장 마감 요약을 출처와 함께 정리해 줘요.</description>
-    </item>
-    <item>
-      <title>인스타그램 콘텐츠 전략 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-Unt3OMAHn921qyfZ978KM</link>
-      <guid isPermaLink="false">bot-Unt3OMAHn921qyfZ978KM</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>브랜드 계정의 촬영용 게시물, 스토리, 답글 초안을 매일 써 주고 주간 성과도 돌아봐 줘요.</description>
-    </item>
-    <item>
-      <title>웹앱 사용자 관점 QA 봇</title>
-      <link>https://xn--739an53af0c.com/#bot-sg0BDzkyVz2mBqIFtzbgc</link>
-      <guid isPermaLink="false">bot-sg0BDzkyVz2mBqIFtzbgc</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
-      <description>실제 브라우저로 웹앱을 사용자처럼 살펴보고 단계마다 화면을 남긴 뒤 확인된 오류를 수정 요청으로 정리해 줘요.</description>
     </item>
 </channel>
 </rss>
