@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko" class="gs-p1 gs-hu"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><style id="theme-css">
+<!doctype html><html lang="ko" class="gs-p1 gs-hu"><head><meta charset="utf-8"><style id="theme-css">
 :root{--card:#fff;--soft:#f7f8fa;--ink2:#111;--mu2:#4b5563;--ln2:#e5e7eb;--tint:#eff6ff;color-scheme:light}
 html[data-theme=dark]{color-scheme:dark;--bg:#121417;--card:#1c2026;--soft:#252a31;--al:#252a31;--ink:#eceef2;--ink2:#eceef2;--mu:#b8c0cc;--mu2:#b8c0cc;--ln:#3a414b;--ln2:#454d58;--a:#2a64d8;--tint:#1d2a40;--dk1e3a8a:#a9c4ff;--dk1e40af:#a9c4ff;--dk1d4ed8:#9cbcff;--dk2563eb:#8ab4ff;--dk555:#c2c8d0;--dk666:#b8c0cc;--dk8a6d3b:#e3c48f;--dk5a4a3a:#e6d3bd;--dk8a8580:#bdb7b0;--dknav:rgba(18,20,23,.92);--dksj:#8a5a12;--at:#8ab4ff;}
 html[data-theme=dark] body{background:var(--bg);color:var(--ink)}
@@ -464,7 +464,7 @@ html[data-s21] #gs-s13b{
  html body #gs-hu a.earth,
  html body #gs-s13b .hd a.earth {display:none!important}
 }</style><!-- gs-motion-20270102 --><link rel="stylesheet" href="/assets/gs-motion-20270102.css"><script defer src="/assets/gs-motion-20270102.js"></script><!-- /gs-motion-20270102 -->
-</head><body>
+<meta name="robots" content="noindex,follow"><style id="gs-empty-style">main.w>:not(p.crumb):not(h1):not(#gs-empty-note):not(#gs-empty-links):not(script):not(style),.eff{display:none!important}</style></head><body>
 <!--gs-header-unify-start-->
 <style id="gs-header-unify-css">/* 2026-11-20 header unify: same home header on every non-home page. */
 html.gs-hu{
@@ -615,8 +615,7 @@ html.gs-hu .fph p{color:#526176}
 
 <p class="crumb"><a href="/">홈</a> &gt; <a href="/prompts/">프롬프트 모음</a> &gt; 교회</p>
 <h1>교회 프롬프트</h1>
-<p class="tr-lead">교회 일에 빈칸만 채워 바로 쓰는 Grok Bot 문장 15개를 모았어요. 복사 버튼으로 가져갈 수 있어요. 봇 설명을 보려면 자세히 보기와 같은 <a href="/templates/church.html">주제 페이지</a>로도 갈 수 있어요.</p>
-<p class="eff">0개 | 복사한 문장은 내 Grok Bot에 붙여 넣으면 돼요.</p>
+<p class="tr-lead" id="gs-empty-note">이 주제에 있던 프롬프트는 원본 봇 페이지가 열리지 않아 잠시 내려 두었어요. 다른 주제에서 필요한 템플릿을 찾아보세요.</p><p class="eff" hidden>0개</p><div id="gs-empty-links" style="display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 48px"><a href="/templates/" style="display:inline-block;padding:10px 18px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;font-weight:700">템플릿 모음 보기</a><a style="display:inline-block;padding:10px 18px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;font-weight:700" href="/prompts/">프롬프트 모음 보기</a></div>
 <ol class="tr-steps">
 <li>할 일에 맞는 문장을 고르세요. 대괄호는 내 내용으로 바꾸면 돼요.</li>
 <li><b>문장 복사</b>를 누른 뒤, 봇을 가져가 그 문장으로 시작하세요.</li>
@@ -799,4 +798,4 @@ import '/vendor/lucian-icons/heart.js';
   }catch(e){}
 })();
 </script>
-</body></html>
+<script id="gs-empty-en">(function(){var q=/[?&]lang=(en|ko)/.exec(location.search),l=null;try{l=localStorage.getItem("gsb-lang")}catch(e){}if(q)l=q[1];if(l!=="en"&&document.documentElement.lang!=="en")return;var M={"이 주제에 있던 템플릿은 원본 페이지가 열리지 않아 잠시 내려 두었어요. 다른 주제에서 필요한 템플릿을 찾아보세요.": "The original pages for the templates in this topic are no longer available, so we have taken them down for now. You can find what you need in other topics.", "이 주제에 있던 프롬프트는 원본 봇 페이지가 열리지 않아 잠시 내려 두었어요. 다른 주제에서 필요한 템플릿을 찾아보세요.": "The original bot pages for the prompts in this topic are no longer available, so we have taken them down for now. You can find what you need in other topics.", "템플릿 모음 보기": "See the template collection", "신앙 템플릿 보기": "See faith templates", "프롬프트 모음 보기": "See the prompt collection", "교회 사역 돕는 템플릿": "Templates for church work", "교회 프롬프트": "Church prompts"};function go(){["#gs-empty-note","#gs-empty-links","h1"].forEach(function(sel){var e=document.querySelector(sel);if(!e)return;var w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT,null),n;while((n=w.nextNode())){var k=n.nodeValue.trim();if(Object.prototype.hasOwnProperty.call(M,k))n.nodeValue=M[k];}});}go();setTimeout(go,800);})();</script></body></html>
