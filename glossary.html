@@ -747,4 +747,47 @@ import '/vendor/lucian-icons/heart.js';
   }catch(e){}
 })();
 </script>
-</body></html>
+<script id="gs-en-menu">(function(){
+var LMAP={"템플릿": "Templates", "갓생 MBTI": "Godsaeng MBTI", "오늘의 사주": "Today's Saju", "프롬프트": "Prompts", "AI 영상 프롬프트": "AI Video Prompts", "처음이세요?": "New here?", "유저가이드": "User Guide", "아티클 모음": "Articles", "Grok Bot University": "Grok Bot University", "이번 주": "This week", "가챠": "Gacha", "나의 기록": "My record", "용어": "Glossary", "응원하기": "Support us", "사용법": "How to use", "템플릿 등록": "Submit a template", "봇 요청": "Request a bot"},AMAP={"주 메뉴": "Main menu", "메뉴 열기": "Open menu", "메뉴 닫기": "Close menu", "어둡게 보기": "Dark mode", "밝게 보기": "Light mode", "갓생봇 홈": "Godsaeng Bot home"};
+var original=new WeakMap();
+function en(){return document.documentElement.lang==='en';}
+function apply(){
+ var english=en();
+ document.querySelectorAll('nav.nav a, #mpanel a').forEach(function(a){
+   if(a.querySelector('*'))return;
+   var current=(a.textContent||'').trim();
+   var ko=a.getAttribute('data-gs-ko');
+   if(!ko){
+     if(Object.prototype.hasOwnProperty.call(LMAP,current))ko=current;
+     else ko=original.get(a);
+   }
+   if(!ko||!Object.prototype.hasOwnProperty.call(LMAP,ko))return;
+   original.set(a,ko);
+   var target=english?LMAP[ko]:ko;
+   if(current!==target)a.textContent=target;
+ });
+ document.querySelectorAll('.hd, #mpanel').forEach(function(root){
+   [root].concat(Array.from(root.querySelectorAll('[aria-label],[title]'))).forEach(function(e){
+     ['aria-label','title'].forEach(function(at){
+       var v=e.getAttribute(at);
+       if(english&&v&&AMAP[v])e.setAttribute(at,AMAP[v]);
+       else if(!english&&v){
+         for(var k in AMAP){if(AMAP[k]===v){e.setAttribute(at,k);break;}}
+       }
+     });
+   });
+   var lb=root.querySelector('#lb');
+   if(lb){var t=english?'KO':'EN';if(lb.textContent!==t)lb.textContent=t;}
+ });
+}
+function start(){
+ apply();
+ var pending=false;
+ var mo=new MutationObserver(function(){
+   if(pending)return;pending=true;
+   requestAnimationFrame(function(){pending=false;apply();});
+ });
+ mo.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['lang','aria-label','title']});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();</script></body></html>
