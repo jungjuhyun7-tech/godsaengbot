@@ -1279,7 +1279,8 @@ html[data-s21] #gs-s13b{
  html body .hd[role="banner"] a.earth,
  html body #gs-hu a.earth,
  html body #gs-s13b .hd a.earth {display:none!important}
-}</style></head><body class="gs-home">
+}</style><!-- gs-motion-20270102 --><link rel="stylesheet" href="/assets/gs-motion-20270102.css"><script defer src="/assets/gs-motion-20270102.js"></script><!-- /gs-motion-20270102 -->
+</head><body class="gs-home">
 <!--gs-tpl-restyle-start-->
 <style id="gs-tpl-restyle-css">/* 2026-11-20 templates restyle v2
    Identical home header + compact playground hero on /templates/ and topic pages.
@@ -3331,4 +3332,19 @@ function start(){
  mo.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['lang','aria-label','title']});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();</script><script id="gs-en-body">(function(){
+var extra=false,loaded=false;
+function stored(){try{return localStorage.getItem('gsb-lang')}catch(e){return null}}
+if(extra){
+ var q=/[?&]lang=(en|ko)/.exec(location.search),l=q?q[1]:stored();
+ if(l==='en'){document.documentElement.lang='en';if(q){try{localStorage.setItem('gsb-lang','en')}catch(e){}}}
+ else if(q&&q[1]==='ko'){document.documentElement.lang='ko';try{localStorage.setItem('gsb-lang','ko')}catch(e){}}
+}
+function load(){
+ if(loaded||document.documentElement.lang!=='en')return;
+ loaded=true;var s=document.createElement('script');s.src="/js/gs-en-body.cd6b1ffdeff9.js";
+ document.body.appendChild(s);
+}
+load();
+new MutationObserver(load).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();</script></body></html>

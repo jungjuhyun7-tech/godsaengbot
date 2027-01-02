@@ -1,0 +1,157 @@
+/* gs-motion-20270102: shared motion timing layer (draft) */
+:root{
+  --gsm-ease: cubic-bezier(.22,.8,.2,1);
+  --gsm-press: 120ms;
+  --gsm-hover: 260ms;
+  --gsm-panel: 450ms;
+  --gsm-shadow: 0 10px 22px -8px rgba(18,17,22,.28);
+}
+
+/* targets: home (Zara) buttons, chips, cards, tiles; shared top menu on subpages; subpage buttons and cards */
+.header .nav a { display: inline-block; }
+
+/* shadow coat: a separate layer whose opacity fades in, so no box-shadow is animated */
+.btn::after, .chip::after, .feed-btn::after, .knob::before, .menu-btn::after,
+.bot-card::after, .prompt-tile::after, .way::after, .week-big::after,
+button.shr::after, button.copy::after, button.tcopy::after, button.dl::after, button.share::after,
+button.btn-ghost::after, button.act-open::after, a.tool::after, a.arc::after, a.pillar::after,
+.tcard::after, .card::after, .cp-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--gsm-shadow);
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+  transition: opacity var(--gsm-hover) var(--gsm-ease);
+}
+.chip, .feed-btn, .menu-btn, button.shr, button.copy, button.tcopy, button.dl, button.share,
+button.btn-ghost, button.act-open, a.tool, a.arc, a.pillar, .tcard, .card, .cp-card {
+  position: relative;
+}
+
+/* base: hover timing 260ms and the shared curve */
+.btn, .chip, .feed-btn, .knob, .menu-btn, .nav .lang, .header .nav a,
+.bot-card, .prompt-tile, .way, .week-big, .action,
+#gs-s13b .nav a, #gs-s13b .mbtn, #gs-s13b .lang, #gs-s13b .thm,
+button.shr, button.copy, button.tcopy, button.dl, button.share, button.btn, a.btn,
+button.btn-ghost, button.act-open, button.star, a.tool, a.vc, a.arc, a.pillar, .tcard, .card, .cp-card {
+  transition-property: transform, opacity, background-color, color, border-color, border-radius, background-size !important;
+  transition-duration: var(--gsm-hover) !important;
+  transition-timing-function: var(--gsm-ease) !important;
+}
+
+/* hover: small lift */
+@media (hover: hover) {
+  .btn:hover, .chip:hover, .feed-btn:hover, .menu-btn:hover, .nav .lang:hover, .header .nav a:hover,
+  .bot-card:hover, .prompt-tile:hover, .way:hover, .week-big:hover, .action:hover,
+  #gs-s13b .nav a:hover, #gs-s13b .mbtn:hover, #gs-s13b .lang:hover, #gs-s13b .thm:hover,
+  button.shr:hover, button.copy:hover, button.tcopy:hover, button.dl:hover, button.share:hover,
+  button.btn:hover, a.btn:hover, button.btn-ghost:hover, button.act-open:hover, button.star:hover,
+  a.tool:hover, a.vc:hover, a.arc:hover, a.pillar:hover, .tcard:hover, .card:hover, .cp-card:hover,
+  .btn:focus-visible, .chip:focus-visible, .prompt-tile:focus-visible, #gs-s13b .nav a:focus-visible {
+    transform: translateY(-3px) !important;
+    transition-duration: var(--gsm-hover) !important;
+    transition-timing-function: var(--gsm-ease) !important;
+  }
+  .btn:hover::after, .chip:hover::after, .feed-btn:hover::after, .knob:hover::before, .menu-btn:hover::after,
+  .bot-card:hover::after, .prompt-tile:hover::after, .way:hover::after, .week-big:hover::after,
+  button.shr:hover::after, button.copy:hover::after, button.tcopy:hover::after, button.dl:hover::after,
+  button.share:hover::after, button.btn-ghost:hover::after, button.act-open:hover::after,
+  a.tool:hover::after, a.arc:hover::after, a.pillar:hover::after,
+  .tcard:hover::after, .card:hover::after, .cp-card:hover::after {
+    opacity: 1;
+  }
+}
+
+/* press: 120ms, slight shrink */
+.btn:active, .chip:active, .feed-btn:active, .knob:active, .menu-btn:active, .nav .lang:active, .header .nav a:active,
+.bot-card:active, .prompt-tile:active, .way:active, .week-big:active, .action:active,
+#gs-s13b .nav a:active, #gs-s13b .mbtn:active, #gs-s13b .lang:active,
+button.shr:active, button.copy:active, button.tcopy:active, button.dl:active, button.share:active,
+button.btn:active, a.btn:active, button.chip:active, button.btn-ghost:active, button.act-open:active,
+button.star:active, a.tool:active, a.vc:active, a.arc:active, a.pillar:active, .tcard:active, .cp-btn:active {
+  transform: scale(.97) !important;
+  transition-duration: var(--gsm-press) !important;
+  transition-timing-function: var(--gsm-ease) !important;
+}
+
+/* touch press: mobile browsers may not apply :active */
+@media (prefers-reduced-motion: no-preference) {
+  html body .gsm-pressed {
+    transform: scale(.97) !important;
+    transition-duration: var(--gsm-press) !important;
+    transition-timing-function: var(--gsm-ease) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body .gsm-pressed { transform: none !important; transition-duration: .01ms !important; }
+}
+
+/* panels and menus opening: 450ms */
+@keyframes gsm-panel-in {
+  from { opacity: 0; transform: translateY(-10px) scale(.985); }
+  to   { opacity: 1; transform: none; }
+}
+.mnav.is-open,
+#gs-s13b .mpanel.is-open, #gs-s13b .mpanel.open,
+dialog[open], [role="dialog"].is-open {
+  animation: gsm-panel-in var(--gsm-panel) var(--gsm-ease) both;
+  transform-origin: top center;
+}
+
+/* the one gentle bounce: gacha result reveal only */
+@keyframes gsm-gacha-reveal {
+  0%   { opacity: 0; transform: translateY(14px) scale(.94); }
+  60%  { opacity: 1; transform: translateY(-4px) scale(1.03); }
+  80%  { transform: translateY(1px) scale(.995); }
+  100% { opacity: 1; transform: none; }
+}
+.result.gsm-gacha-reveal {
+  animation: gsm-gacha-reveal 520ms var(--gsm-ease) both;
+  transform-origin: 20% 50%;
+}
+
+/* pause looping CSS animations that are offscreen or in a hidden tab */
+.gsm-offscreen, .gsm-offscreen::before, .gsm-offscreen::after {
+  animation-play-state: paused !important;
+}
+html:not(.gsm-live-pause).gsm-tab-hidden *,
+html:not(.gsm-live-pause).gsm-tab-hidden *::before,
+html:not(.gsm-live-pause).gsm-tab-hidden *::after,
+html.gsm-live-pause.gsm-tab-hidden *:not(.cloud, .ceye),
+html.gsm-live-pause.gsm-tab-hidden *:not(.cloud, .ceye)::before,
+html.gsm-live-pause.gsm-tab-hidden *:not(.cloud, .ceye)::after {
+  animation-play-state: paused !important;
+}
+
+/* reduced motion: turn this layer off */
+@media (prefers-reduced-motion: reduce) {
+  .btn, .chip, .feed-btn, .knob, .menu-btn, .nav .lang,
+  .bot-card, .prompt-tile, .way, .week-big, .action,
+  #gs-s13b .nav a, button, .card, .tcard, .cp-card {
+    transition-duration: .01ms !important;
+  }
+  .btn:hover, .chip:hover, .bot-card:hover, .prompt-tile:hover, .way:hover, .action:hover,
+  .btn:active, .chip:active, .bot-card:active, .prompt-tile:active,
+  #gs-s13b .nav a:hover, #gs-s13b .nav a:active {
+    transform: none !important;
+  }
+  .mnav.is-open, .result.gsm-gacha-reveal, dialog[open] { animation: none !important; }
+  .btn::after, .chip::after, .bot-card::after, .prompt-tile::after { transition: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body :is(.btn, .chip, .feed-btn, .knob, .menu-btn, .nav .lang, .header .nav a,
+    .bot-card, .prompt-tile, .way, .week-big, .action,
+    #gs-s13b .nav a, #gs-s13b .mbtn, #gs-s13b .lang, #gs-s13b .thm,
+    button, .card, .tcard, .cp-card):is(:hover, :active, :focus-visible, :focus-within),
+  html body :is(.btn, .chip, .feed-btn, .knob, .menu-btn, .nav .lang, .header .nav a,
+    .bot-card, .prompt-tile, .way, .week-big, .action, button, .card, .tcard, .cp-card) {
+    transition-duration: .01ms !important;
+    transform: none !important;
+  }
+  html body :is(.btn, .chip, .bot-card, .prompt-tile, .way, .week-big)::after,
+  html body .knob::before { opacity: 0 !important; transition: none !important; }
+}
